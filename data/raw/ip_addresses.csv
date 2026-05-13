@@ -1,0 +1,5001 @@
+ip_id,ip_country,isp_type,ip_city,proxy_vpn_flag
+1,US,residential,Seattle,False
+2,GB,residential,London,False
+3,US,residential,New York,False
+4,US,mobile,Seattle,False
+5,US,hosting,Chicago,True
+6,US,mobile,Los Angeles,False
+7,US,residential,Los Angeles,False
+8,US,mobile,Los Angeles,False
+9,US,residential,Seattle,False
+10,US,datacenter,New York,True
+11,US,residential,Seattle,False
+12,FR,residential,Marseille,False
+13,ES,residential,Valencia,False
+14,US,residential,New York,False
+15,US,residential,Miami,False
+16,CA,residential,Vancouver,False
+17,US,residential,New York,False
+18,IT,residential,Rome,False
+19,GB,residential,London,False
+20,US,residential,Los Angeles,False
+21,US,residential,Los Angeles,False
+22,CA,mobile,Montreal,False
+23,US,unknown,Miami,True
+24,US,residential,New York,False
+25,DE,hosting,Frankfurt,True
+26,US,residential,Los Angeles,False
+27,GB,mobile,Birmingham,False
+28,NL,mobile,Rotterdam,False
+29,US,residential,Los Angeles,False
+30,US,mobile,Dallas,False
+31,NL,hosting,Rotterdam,True
+32,US,hosting,New York,True
+33,US,mobile,Los Angeles,False
+34,FR,datacenter,Marseille,True
+35,US,residential,Dallas,False
+36,US,residential,Chicago,False
+37,US,residential,Chicago,False
+38,ES,residential,Madrid,False
+39,DE,residential,Berlin,False
+40,CA,mobile,Vancouver,False
+41,US,residential,New York,False
+42,US,mobile,New York,False
+43,ES,mobile,Barcelona,False
+44,GB,mobile,London,False
+45,US,datacenter,Chicago,True
+46,NL,datacenter,Rotterdam,True
+47,NL,mobile,Rotterdam,False
+48,GB,residential,London,False
+49,IT,mobile,Milan,False
+50,US,residential,Miami,False
+51,GB,mobile,London,False
+52,US,residential,Dallas,False
+53,GB,unknown,London,True
+54,ES,mobile,Valencia,False
+55,US,residential,Chicago,False
+56,DE,residential,Frankfurt,False
+57,US,datacenter,Miami,True
+58,CA,residential,Vancouver,False
+59,US,residential,Miami,False
+60,US,residential,Los Angeles,False
+61,CA,datacenter,Montreal,True
+62,CA,residential,Toronto,False
+63,US,residential,New York,False
+64,US,residential,Seattle,False
+65,GB,residential,London,False
+66,CA,hosting,Vancouver,True
+67,US,residential,New York,False
+68,GB,residential,London,False
+69,GB,mobile,London,False
+70,GB,hosting,Manchester,True
+71,FR,hosting,Lyon,True
+72,CA,residential,Vancouver,False
+73,NL,residential,Rotterdam,False
+74,IT,hosting,Rome,True
+75,DE,residential,Munich,False
+76,US,mobile,Chicago,False
+77,US,residential,Los Angeles,False
+78,FR,residential,Marseille,False
+79,US,hosting,Chicago,True
+80,US,residential,Seattle,False
+81,ES,residential,Valencia,False
+82,CA,residential,Montreal,False
+83,US,residential,New York,False
+84,NL,residential,Amsterdam,False
+85,GB,datacenter,Birmingham,True
+86,US,mobile,Seattle,False
+87,US,residential,Los Angeles,False
+88,GB,residential,London,False
+89,GB,datacenter,Manchester,True
+90,GB,residential,Manchester,False
+91,US,residential,Chicago,False
+92,GB,residential,Birmingham,False
+93,CA,residential,Montreal,False
+94,FR,residential,Marseille,False
+95,CA,unknown,Toronto,True
+96,US,residential,Seattle,False
+97,US,mobile,Chicago,False
+98,GB,mobile,London,False
+99,GB,residential,London,False
+100,US,datacenter,New York,True
+101,US,residential,Chicago,False
+102,US,hosting,Dallas,True
+103,US,residential,Chicago,False
+104,US,hosting,New York,True
+105,FR,datacenter,Paris,True
+106,GB,residential,Birmingham,False
+107,NL,residential,Rotterdam,False
+108,ES,residential,Madrid,False
+109,CA,residential,Montreal,False
+110,US,mobile,Dallas,False
+111,ES,residential,Barcelona,False
+112,US,mobile,Seattle,False
+113,US,residential,Dallas,False
+114,US,residential,Los Angeles,False
+115,US,mobile,Chicago,False
+116,US,datacenter,Los Angeles,True
+117,US,residential,Los Angeles,False
+118,US,residential,Seattle,False
+119,CA,residential,Montreal,False
+120,GB,residential,Birmingham,False
+121,US,mobile,Chicago,False
+122,US,residential,Seattle,False
+123,US,hosting,Miami,True
+124,US,residential,Dallas,False
+125,GB,residential,Birmingham,False
+126,FR,residential,Lyon,False
+127,US,residential,Chicago,False
+128,US,datacenter,Los Angeles,True
+129,US,datacenter,Los Angeles,True
+130,US,residential,Miami,False
+131,US,residential,Dallas,False
+132,US,datacenter,New York,True
+133,US,residential,New York,False
+134,NL,datacenter,Amsterdam,True
+135,FR,residential,Paris,False
+136,CA,residential,Montreal,False
+137,DE,residential,Berlin,False
+138,US,mobile,Seattle,False
+139,US,datacenter,Dallas,True
+140,US,residential,Miami,False
+141,CA,residential,Toronto,False
+142,ES,mobile,Barcelona,False
+143,US,residential,Dallas,False
+144,US,datacenter,Miami,True
+145,FR,residential,Lyon,False
+146,US,datacenter,Miami,True
+147,GB,residential,Manchester,False
+148,US,residential,Miami,False
+149,US,residential,New York,False
+150,GB,datacenter,Birmingham,True
+151,US,residential,Seattle,False
+152,US,hosting,New York,True
+153,ES,residential,Valencia,False
+154,US,mobile,Miami,False
+155,US,mobile,Chicago,False
+156,US,residential,Seattle,False
+157,US,datacenter,Chicago,True
+158,US,hosting,New York,True
+159,US,residential,Chicago,False
+160,US,datacenter,Dallas,True
+161,US,mobile,Los Angeles,False
+162,FR,residential,Lyon,False
+163,US,residential,New York,False
+164,GB,residential,Birmingham,False
+165,US,residential,Seattle,False
+166,US,residential,Chicago,False
+167,US,unknown,Miami,True
+168,FR,residential,Paris,False
+169,US,mobile,Miami,False
+170,US,residential,New York,False
+171,US,residential,Seattle,False
+172,CA,residential,Vancouver,False
+173,NL,mobile,Amsterdam,False
+174,US,mobile,Los Angeles,False
+175,CA,residential,Vancouver,False
+176,US,residential,Los Angeles,False
+177,IT,datacenter,Rome,True
+178,GB,residential,Birmingham,False
+179,US,hosting,Chicago,True
+180,US,residential,Dallas,False
+181,US,datacenter,New York,True
+182,CA,datacenter,Toronto,True
+183,US,residential,Chicago,False
+184,GB,datacenter,Manchester,True
+185,CA,mobile,Toronto,False
+186,US,residential,New York,False
+187,CA,hosting,Toronto,True
+188,ES,mobile,Valencia,False
+189,US,residential,New York,False
+190,DE,residential,Berlin,False
+191,US,residential,Seattle,False
+192,US,residential,Dallas,False
+193,NL,residential,Amsterdam,False
+194,GB,hosting,Birmingham,True
+195,CA,mobile,Toronto,False
+196,US,mobile,Los Angeles,False
+197,US,residential,Seattle,False
+198,US,residential,Dallas,False
+199,CA,residential,Montreal,False
+200,CA,mobile,Toronto,False
+201,US,residential,Chicago,False
+202,US,residential,Miami,False
+203,CA,datacenter,Montreal,True
+204,NL,datacenter,Rotterdam,True
+205,US,mobile,Los Angeles,False
+206,CA,residential,Montreal,False
+207,DE,residential,Frankfurt,False
+208,US,residential,Seattle,False
+209,US,hosting,Los Angeles,True
+210,CA,residential,Montreal,False
+211,DE,mobile,Munich,False
+212,CA,residential,Vancouver,False
+213,US,mobile,Seattle,False
+214,US,residential,Seattle,False
+215,US,residential,Chicago,False
+216,US,residential,Dallas,False
+217,US,residential,Miami,False
+218,US,residential,Dallas,False
+219,GB,residential,London,False
+220,US,residential,Los Angeles,False
+221,US,residential,Los Angeles,False
+222,DE,residential,Berlin,False
+223,DE,residential,Munich,False
+224,US,residential,New York,False
+225,IT,mobile,Rome,False
+226,US,residential,Miami,False
+227,US,residential,Los Angeles,False
+228,US,hosting,New York,True
+229,FR,residential,Paris,False
+230,DE,residential,Frankfurt,False
+231,GB,mobile,Birmingham,False
+232,US,residential,New York,False
+233,GB,residential,London,False
+234,US,datacenter,New York,True
+235,FR,hosting,Paris,True
+236,US,residential,Chicago,False
+237,US,residential,New York,False
+238,NL,residential,Amsterdam,False
+239,US,residential,Chicago,False
+240,US,residential,Seattle,False
+241,US,residential,Dallas,False
+242,FR,residential,Paris,False
+243,US,hosting,Miami,True
+244,US,residential,Los Angeles,False
+245,US,residential,Seattle,False
+246,US,datacenter,Miami,True
+247,ES,residential,Valencia,False
+248,NL,mobile,Rotterdam,False
+249,IT,residential,Rome,False
+250,US,residential,Dallas,False
+251,DE,mobile,Munich,False
+252,CA,residential,Toronto,False
+253,US,residential,New York,False
+254,DE,mobile,Berlin,False
+255,FR,residential,Marseille,False
+256,US,residential,Dallas,False
+257,NL,unknown,Rotterdam,True
+258,FR,datacenter,Lyon,True
+259,GB,residential,Manchester,False
+260,FR,residential,Lyon,False
+261,US,residential,Seattle,False
+262,DE,residential,Berlin,False
+263,CA,residential,Montreal,False
+264,US,residential,Seattle,False
+265,US,residential,Seattle,False
+266,FR,mobile,Paris,False
+267,ES,residential,Madrid,False
+268,IT,mobile,Milan,False
+269,US,datacenter,Seattle,True
+270,US,mobile,Chicago,False
+271,GB,residential,London,False
+272,FR,unknown,Paris,True
+273,DE,residential,Berlin,False
+274,US,residential,Los Angeles,False
+275,GB,residential,Birmingham,False
+276,US,residential,Dallas,False
+277,GB,residential,London,False
+278,US,residential,Dallas,False
+279,US,residential,Los Angeles,False
+280,DE,hosting,Munich,True
+281,US,mobile,Dallas,False
+282,US,residential,Los Angeles,False
+283,US,residential,New York,False
+284,US,datacenter,Dallas,True
+285,US,hosting,Miami,True
+286,US,residential,New York,False
+287,US,datacenter,New York,True
+288,US,unknown,Seattle,True
+289,US,residential,Miami,False
+290,US,unknown,New York,True
+291,US,hosting,New York,True
+292,US,mobile,Los Angeles,False
+293,FR,datacenter,Paris,True
+294,FR,residential,Lyon,False
+295,FR,hosting,Lyon,True
+296,US,residential,Dallas,False
+297,US,residential,Los Angeles,False
+298,US,datacenter,Dallas,True
+299,GB,hosting,London,True
+300,US,mobile,Los Angeles,False
+301,CA,residential,Vancouver,False
+302,GB,residential,London,False
+303,ES,datacenter,Barcelona,True
+304,NL,residential,Rotterdam,False
+305,FR,hosting,Lyon,True
+306,US,hosting,Chicago,True
+307,IT,residential,Milan,False
+308,GB,residential,Birmingham,False
+309,GB,residential,Birmingham,False
+310,US,mobile,Miami,False
+311,US,residential,Seattle,False
+312,CA,mobile,Montreal,False
+313,US,datacenter,Dallas,True
+314,US,residential,Los Angeles,False
+315,US,residential,Los Angeles,False
+316,US,datacenter,Chicago,True
+317,US,residential,Los Angeles,False
+318,US,residential,New York,False
+319,US,mobile,Miami,False
+320,US,mobile,Seattle,False
+321,US,residential,Miami,False
+322,IT,mobile,Rome,False
+323,US,residential,Seattle,False
+324,CA,datacenter,Vancouver,True
+325,US,hosting,New York,True
+326,US,residential,New York,False
+327,US,hosting,Miami,True
+328,IT,hosting,Milan,True
+329,US,residential,Miami,False
+330,US,residential,Miami,False
+331,CA,mobile,Toronto,False
+332,DE,residential,Berlin,False
+333,CA,residential,Montreal,False
+334,US,residential,New York,False
+335,CA,residential,Toronto,False
+336,IT,residential,Rome,False
+337,FR,datacenter,Marseille,True
+338,US,datacenter,New York,True
+339,US,residential,Seattle,False
+340,US,residential,Los Angeles,False
+341,CA,hosting,Vancouver,True
+342,US,hosting,New York,True
+343,US,datacenter,Miami,True
+344,US,residential,Los Angeles,False
+345,US,residential,Miami,False
+346,US,hosting,Miami,True
+347,US,hosting,New York,True
+348,IT,datacenter,Rome,True
+349,DE,mobile,Munich,False
+350,US,residential,Seattle,False
+351,US,residential,Miami,False
+352,US,residential,Miami,False
+353,CA,residential,Montreal,False
+354,US,mobile,Chicago,False
+355,IT,mobile,Milan,False
+356,CA,residential,Toronto,False
+357,IT,residential,Milan,False
+358,US,hosting,Los Angeles,True
+359,CA,residential,Vancouver,False
+360,US,unknown,Dallas,True
+361,US,mobile,Los Angeles,False
+362,FR,residential,Marseille,False
+363,US,residential,Seattle,False
+364,US,mobile,Chicago,False
+365,US,mobile,Dallas,False
+366,US,residential,Chicago,False
+367,GB,residential,London,False
+368,GB,residential,London,False
+369,DE,datacenter,Munich,True
+370,IT,residential,Rome,False
+371,US,mobile,New York,False
+372,US,datacenter,Miami,True
+373,US,residential,Los Angeles,False
+374,US,residential,Miami,False
+375,DE,residential,Munich,False
+376,CA,residential,Toronto,False
+377,US,residential,Chicago,False
+378,FR,residential,Paris,False
+379,CA,residential,Toronto,False
+380,US,residential,Chicago,False
+381,US,residential,Chicago,False
+382,ES,datacenter,Madrid,True
+383,US,residential,Dallas,False
+384,IT,hosting,Milan,True
+385,US,residential,Miami,False
+386,US,residential,Seattle,False
+387,CA,mobile,Montreal,False
+388,US,residential,New York,False
+389,DE,hosting,Frankfurt,True
+390,CA,datacenter,Montreal,True
+391,NL,residential,Rotterdam,False
+392,GB,residential,Birmingham,False
+393,US,datacenter,New York,True
+394,US,datacenter,Los Angeles,True
+395,US,residential,Chicago,False
+396,ES,mobile,Madrid,False
+397,US,mobile,New York,False
+398,CA,datacenter,Montreal,True
+399,US,datacenter,Miami,True
+400,US,residential,Los Angeles,False
+401,US,datacenter,Chicago,True
+402,GB,hosting,Manchester,True
+403,US,residential,Miami,False
+404,US,residential,Los Angeles,False
+405,US,residential,Seattle,False
+406,GB,residential,Manchester,False
+407,US,mobile,Los Angeles,False
+408,US,residential,Seattle,False
+409,US,datacenter,Seattle,True
+410,CA,residential,Vancouver,False
+411,US,residential,Miami,False
+412,NL,residential,Rotterdam,False
+413,US,mobile,Chicago,False
+414,GB,residential,London,False
+415,FR,unknown,Paris,True
+416,US,datacenter,Seattle,True
+417,US,residential,Dallas,False
+418,FR,residential,Lyon,False
+419,US,residential,New York,False
+420,US,mobile,New York,False
+421,US,residential,Chicago,False
+422,US,residential,Los Angeles,False
+423,CA,mobile,Montreal,False
+424,US,residential,Chicago,False
+425,US,residential,Los Angeles,False
+426,CA,hosting,Montreal,True
+427,DE,residential,Munich,False
+428,US,residential,Miami,False
+429,ES,datacenter,Valencia,True
+430,US,hosting,Dallas,True
+431,GB,residential,Birmingham,False
+432,US,residential,New York,False
+433,US,hosting,New York,True
+434,DE,mobile,Berlin,False
+435,CA,residential,Montreal,False
+436,NL,residential,Amsterdam,False
+437,DE,residential,Frankfurt,False
+438,US,residential,New York,False
+439,DE,mobile,Munich,False
+440,US,residential,Miami,False
+441,US,residential,Miami,False
+442,US,residential,Los Angeles,False
+443,FR,residential,Lyon,False
+444,US,residential,Los Angeles,False
+445,GB,hosting,London,True
+446,US,residential,Chicago,False
+447,FR,hosting,Lyon,True
+448,FR,unknown,Paris,True
+449,US,mobile,Chicago,False
+450,GB,residential,London,False
+451,US,residential,Seattle,False
+452,CA,residential,Toronto,False
+453,ES,residential,Valencia,False
+454,NL,residential,Amsterdam,False
+455,US,residential,Chicago,False
+456,US,residential,Miami,False
+457,US,residential,Dallas,False
+458,DE,residential,Frankfurt,False
+459,GB,residential,Birmingham,False
+460,US,residential,Los Angeles,False
+461,US,mobile,Los Angeles,False
+462,CA,residential,Toronto,False
+463,US,datacenter,Los Angeles,True
+464,US,residential,Dallas,False
+465,US,mobile,New York,False
+466,FR,residential,Paris,False
+467,US,hosting,Seattle,True
+468,GB,residential,Manchester,False
+469,ES,mobile,Barcelona,False
+470,US,residential,Seattle,False
+471,CA,hosting,Montreal,True
+472,ES,residential,Madrid,False
+473,US,residential,Chicago,False
+474,IT,residential,Rome,False
+475,US,mobile,Seattle,False
+476,US,residential,New York,False
+477,FR,residential,Lyon,False
+478,US,datacenter,New York,True
+479,GB,residential,Manchester,False
+480,US,residential,Los Angeles,False
+481,CA,datacenter,Toronto,True
+482,US,residential,Dallas,False
+483,US,hosting,Chicago,True
+484,GB,residential,Manchester,False
+485,US,residential,Los Angeles,False
+486,DE,residential,Berlin,False
+487,NL,mobile,Amsterdam,False
+488,US,datacenter,Seattle,True
+489,FR,residential,Paris,False
+490,US,residential,Dallas,False
+491,ES,hosting,Barcelona,True
+492,NL,mobile,Rotterdam,False
+493,CA,residential,Toronto,False
+494,US,residential,Chicago,False
+495,DE,hosting,Munich,True
+496,ES,mobile,Valencia,False
+497,US,residential,Miami,False
+498,US,residential,Dallas,False
+499,US,mobile,Seattle,False
+500,FR,residential,Marseille,False
+501,US,residential,Chicago,False
+502,CA,mobile,Toronto,False
+503,US,residential,New York,False
+504,ES,residential,Barcelona,False
+505,US,mobile,Los Angeles,False
+506,IT,residential,Milan,False
+507,US,residential,New York,False
+508,US,residential,New York,False
+509,US,residential,Miami,False
+510,US,residential,Dallas,False
+511,GB,datacenter,Manchester,True
+512,DE,residential,Frankfurt,False
+513,GB,hosting,Manchester,True
+514,IT,mobile,Milan,False
+515,US,residential,Miami,False
+516,IT,residential,Rome,False
+517,US,residential,Dallas,False
+518,FR,residential,Marseille,False
+519,US,residential,Los Angeles,False
+520,US,mobile,Chicago,False
+521,US,mobile,New York,False
+522,FR,residential,Marseille,False
+523,GB,residential,Manchester,False
+524,US,residential,New York,False
+525,ES,residential,Valencia,False
+526,ES,residential,Valencia,False
+527,US,residential,Seattle,False
+528,FR,residential,Marseille,False
+529,US,residential,Seattle,False
+530,FR,residential,Marseille,False
+531,US,hosting,Seattle,True
+532,US,residential,Los Angeles,False
+533,GB,hosting,Manchester,True
+534,US,datacenter,Dallas,True
+535,CA,residential,Toronto,False
+536,GB,residential,Birmingham,False
+537,CA,datacenter,Vancouver,True
+538,GB,residential,Birmingham,False
+539,CA,mobile,Vancouver,False
+540,US,datacenter,Seattle,True
+541,US,hosting,New York,True
+542,FR,residential,Marseille,False
+543,FR,unknown,Lyon,True
+544,US,unknown,Miami,True
+545,FR,residential,Lyon,False
+546,US,mobile,Seattle,False
+547,US,residential,Dallas,False
+548,US,residential,Chicago,False
+549,GB,residential,Manchester,False
+550,US,mobile,Seattle,False
+551,FR,residential,Lyon,False
+552,NL,mobile,Amsterdam,False
+553,NL,datacenter,Amsterdam,True
+554,US,residential,Dallas,False
+555,ES,mobile,Valencia,False
+556,CA,residential,Vancouver,False
+557,GB,residential,Birmingham,False
+558,NL,residential,Amsterdam,False
+559,GB,residential,Birmingham,False
+560,US,datacenter,Miami,True
+561,US,residential,Chicago,False
+562,GB,residential,Manchester,False
+563,NL,mobile,Amsterdam,False
+564,ES,unknown,Barcelona,True
+565,CA,residential,Vancouver,False
+566,US,residential,Los Angeles,False
+567,US,residential,Dallas,False
+568,US,residential,Miami,False
+569,US,residential,Miami,False
+570,GB,residential,Birmingham,False
+571,FR,residential,Lyon,False
+572,US,unknown,Dallas,True
+573,FR,datacenter,Lyon,True
+574,GB,mobile,Manchester,False
+575,US,residential,Seattle,False
+576,GB,mobile,London,False
+577,DE,residential,Frankfurt,False
+578,CA,residential,Vancouver,False
+579,US,residential,Seattle,False
+580,US,residential,Los Angeles,False
+581,US,hosting,Seattle,True
+582,NL,mobile,Amsterdam,False
+583,US,mobile,Chicago,False
+584,GB,residential,Birmingham,False
+585,NL,mobile,Rotterdam,False
+586,DE,unknown,Berlin,True
+587,US,mobile,Los Angeles,False
+588,DE,mobile,Frankfurt,False
+589,GB,unknown,Manchester,True
+590,US,residential,Los Angeles,False
+591,GB,datacenter,London,True
+592,FR,residential,Paris,False
+593,US,residential,New York,False
+594,FR,mobile,Paris,False
+595,US,residential,Los Angeles,False
+596,US,unknown,Dallas,True
+597,US,residential,Miami,False
+598,GB,residential,London,False
+599,US,residential,Dallas,False
+600,US,datacenter,Dallas,True
+601,US,residential,Seattle,False
+602,DE,mobile,Frankfurt,False
+603,US,hosting,Los Angeles,True
+604,GB,residential,Birmingham,False
+605,GB,residential,Birmingham,False
+606,US,residential,Dallas,False
+607,CA,residential,Vancouver,False
+608,US,residential,Dallas,False
+609,CA,residential,Toronto,False
+610,NL,datacenter,Amsterdam,True
+611,US,mobile,Seattle,False
+612,FR,residential,Marseille,False
+613,FR,datacenter,Paris,True
+614,US,residential,New York,False
+615,GB,mobile,Manchester,False
+616,GB,residential,London,False
+617,US,residential,Los Angeles,False
+618,US,residential,Seattle,False
+619,US,residential,Miami,False
+620,GB,datacenter,Manchester,True
+621,US,residential,New York,False
+622,US,residential,Miami,False
+623,FR,residential,Paris,False
+624,US,residential,New York,False
+625,US,residential,Dallas,False
+626,US,mobile,Los Angeles,False
+627,US,residential,Dallas,False
+628,CA,datacenter,Montreal,True
+629,US,residential,Miami,False
+630,US,residential,Miami,False
+631,US,residential,Miami,False
+632,US,residential,Chicago,False
+633,US,residential,Dallas,False
+634,US,residential,Miami,False
+635,CA,residential,Montreal,False
+636,US,mobile,Miami,False
+637,US,hosting,Dallas,True
+638,FR,residential,Marseille,False
+639,US,residential,Dallas,False
+640,US,residential,Los Angeles,False
+641,GB,hosting,Birmingham,True
+642,US,residential,Dallas,False
+643,US,hosting,Dallas,True
+644,CA,residential,Vancouver,False
+645,US,datacenter,Los Angeles,True
+646,US,hosting,Seattle,True
+647,US,residential,Chicago,False
+648,US,mobile,Miami,False
+649,IT,mobile,Milan,False
+650,US,residential,Seattle,False
+651,US,residential,Los Angeles,False
+652,US,datacenter,Chicago,True
+653,CA,hosting,Vancouver,True
+654,US,hosting,New York,True
+655,GB,unknown,Birmingham,True
+656,FR,mobile,Lyon,False
+657,US,residential,Los Angeles,False
+658,US,residential,Chicago,False
+659,IT,residential,Milan,False
+660,FR,residential,Lyon,False
+661,US,mobile,Miami,False
+662,ES,mobile,Madrid,False
+663,GB,datacenter,London,True
+664,US,residential,Los Angeles,False
+665,FR,hosting,Paris,True
+666,GB,residential,Manchester,False
+667,FR,mobile,Marseille,False
+668,US,residential,Los Angeles,False
+669,DE,residential,Frankfurt,False
+670,US,residential,Los Angeles,False
+671,GB,residential,London,False
+672,US,datacenter,Dallas,True
+673,US,hosting,Dallas,True
+674,DE,mobile,Munich,False
+675,US,residential,Miami,False
+676,ES,residential,Barcelona,False
+677,US,residential,Dallas,False
+678,CA,mobile,Toronto,False
+679,US,residential,Los Angeles,False
+680,CA,residential,Vancouver,False
+681,GB,residential,Manchester,False
+682,FR,residential,Marseille,False
+683,FR,mobile,Marseille,False
+684,US,residential,New York,False
+685,CA,residential,Montreal,False
+686,DE,residential,Munich,False
+687,DE,residential,Munich,False
+688,ES,residential,Madrid,False
+689,FR,residential,Lyon,False
+690,GB,residential,Manchester,False
+691,GB,mobile,Manchester,False
+692,DE,residential,Munich,False
+693,FR,residential,Marseille,False
+694,US,residential,Seattle,False
+695,DE,residential,Frankfurt,False
+696,NL,residential,Amsterdam,False
+697,US,residential,Dallas,False
+698,US,residential,Los Angeles,False
+699,US,mobile,Chicago,False
+700,US,residential,Dallas,False
+701,ES,residential,Barcelona,False
+702,US,mobile,New York,False
+703,GB,mobile,Manchester,False
+704,FR,residential,Lyon,False
+705,FR,mobile,Marseille,False
+706,US,residential,Seattle,False
+707,US,residential,Dallas,False
+708,US,residential,Seattle,False
+709,US,unknown,Los Angeles,True
+710,US,mobile,Dallas,False
+711,US,residential,Los Angeles,False
+712,US,residential,Miami,False
+713,US,mobile,Miami,False
+714,US,residential,New York,False
+715,FR,residential,Lyon,False
+716,GB,residential,Birmingham,False
+717,GB,residential,Birmingham,False
+718,DE,residential,Frankfurt,False
+719,US,mobile,New York,False
+720,DE,residential,Berlin,False
+721,US,mobile,Seattle,False
+722,US,residential,Dallas,False
+723,US,mobile,Los Angeles,False
+724,US,hosting,Dallas,True
+725,US,residential,Los Angeles,False
+726,NL,mobile,Amsterdam,False
+727,CA,mobile,Vancouver,False
+728,US,datacenter,Dallas,True
+729,DE,residential,Munich,False
+730,DE,residential,Berlin,False
+731,US,residential,Dallas,False
+732,GB,residential,Manchester,False
+733,NL,unknown,Rotterdam,True
+734,CA,residential,Vancouver,False
+735,CA,datacenter,Vancouver,True
+736,FR,datacenter,Lyon,True
+737,GB,residential,Manchester,False
+738,IT,unknown,Rome,True
+739,US,datacenter,Dallas,True
+740,FR,residential,Paris,False
+741,CA,residential,Montreal,False
+742,US,residential,Miami,False
+743,ES,residential,Madrid,False
+744,IT,residential,Milan,False
+745,US,mobile,Los Angeles,False
+746,ES,residential,Valencia,False
+747,US,datacenter,New York,True
+748,US,residential,Seattle,False
+749,US,residential,New York,False
+750,ES,residential,Madrid,False
+751,DE,hosting,Berlin,True
+752,US,residential,Los Angeles,False
+753,CA,datacenter,Toronto,True
+754,US,residential,Miami,False
+755,DE,residential,Berlin,False
+756,US,mobile,Los Angeles,False
+757,US,unknown,Los Angeles,True
+758,FR,mobile,Lyon,False
+759,CA,mobile,Montreal,False
+760,DE,residential,Berlin,False
+761,GB,residential,Birmingham,False
+762,US,residential,Los Angeles,False
+763,GB,residential,Manchester,False
+764,US,residential,Seattle,False
+765,US,residential,Chicago,False
+766,DE,residential,Munich,False
+767,DE,datacenter,Berlin,True
+768,ES,residential,Valencia,False
+769,CA,residential,Montreal,False
+770,NL,residential,Amsterdam,False
+771,CA,hosting,Toronto,True
+772,US,residential,Chicago,False
+773,US,residential,New York,False
+774,DE,residential,Frankfurt,False
+775,GB,residential,London,False
+776,US,residential,Chicago,False
+777,US,residential,Miami,False
+778,US,residential,Seattle,False
+779,US,residential,Dallas,False
+780,US,residential,Dallas,False
+781,US,residential,Seattle,False
+782,FR,residential,Paris,False
+783,ES,residential,Madrid,False
+784,FR,residential,Marseille,False
+785,CA,mobile,Montreal,False
+786,CA,mobile,Montreal,False
+787,ES,residential,Madrid,False
+788,US,residential,New York,False
+789,US,mobile,Seattle,False
+790,US,mobile,Chicago,False
+791,CA,residential,Montreal,False
+792,US,residential,Miami,False
+793,US,mobile,New York,False
+794,DE,residential,Frankfurt,False
+795,GB,residential,London,False
+796,US,mobile,Chicago,False
+797,CA,residential,Montreal,False
+798,DE,residential,Munich,False
+799,US,residential,Seattle,False
+800,US,mobile,Chicago,False
+801,US,residential,New York,False
+802,FR,hosting,Marseille,True
+803,DE,residential,Frankfurt,False
+804,US,mobile,Chicago,False
+805,US,residential,New York,False
+806,US,datacenter,Dallas,True
+807,US,residential,Dallas,False
+808,US,residential,New York,False
+809,US,datacenter,Dallas,True
+810,US,datacenter,Chicago,True
+811,US,residential,Seattle,False
+812,US,datacenter,Dallas,True
+813,FR,mobile,Marseille,False
+814,US,residential,Los Angeles,False
+815,US,unknown,Dallas,True
+816,NL,residential,Amsterdam,False
+817,US,residential,Seattle,False
+818,US,residential,Miami,False
+819,US,hosting,Seattle,True
+820,US,residential,Chicago,False
+821,CA,mobile,Montreal,False
+822,US,mobile,Miami,False
+823,US,residential,Dallas,False
+824,IT,residential,Milan,False
+825,US,residential,Dallas,False
+826,CA,residential,Montreal,False
+827,FR,datacenter,Marseille,True
+828,ES,hosting,Barcelona,True
+829,US,hosting,Chicago,True
+830,IT,residential,Rome,False
+831,GB,mobile,London,False
+832,CA,datacenter,Vancouver,True
+833,GB,datacenter,Manchester,True
+834,US,residential,Los Angeles,False
+835,US,residential,Dallas,False
+836,CA,hosting,Montreal,True
+837,US,mobile,Miami,False
+838,DE,datacenter,Frankfurt,True
+839,US,residential,Dallas,False
+840,DE,residential,Munich,False
+841,US,mobile,New York,False
+842,US,residential,Dallas,False
+843,DE,residential,Munich,False
+844,US,residential,Los Angeles,False
+845,DE,residential,Munich,False
+846,DE,residential,Berlin,False
+847,US,residential,Chicago,False
+848,US,residential,Chicago,False
+849,US,residential,Chicago,False
+850,DE,hosting,Munich,True
+851,FR,mobile,Marseille,False
+852,US,residential,Seattle,False
+853,US,residential,Chicago,False
+854,US,mobile,Miami,False
+855,US,residential,New York,False
+856,IT,residential,Rome,False
+857,US,datacenter,New York,True
+858,US,residential,Los Angeles,False
+859,DE,mobile,Frankfurt,False
+860,CA,residential,Vancouver,False
+861,US,residential,Dallas,False
+862,US,residential,Miami,False
+863,GB,hosting,London,True
+864,GB,residential,Birmingham,False
+865,US,datacenter,Dallas,True
+866,US,datacenter,Seattle,True
+867,FR,residential,Marseille,False
+868,US,mobile,Dallas,False
+869,US,mobile,Dallas,False
+870,GB,residential,London,False
+871,CA,residential,Toronto,False
+872,CA,residential,Vancouver,False
+873,GB,residential,London,False
+874,FR,mobile,Lyon,False
+875,US,mobile,Seattle,False
+876,CA,residential,Toronto,False
+877,GB,unknown,Manchester,True
+878,CA,hosting,Montreal,True
+879,ES,residential,Valencia,False
+880,GB,datacenter,Manchester,True
+881,US,residential,Dallas,False
+882,FR,residential,Marseille,False
+883,US,datacenter,Miami,True
+884,US,residential,Chicago,False
+885,CA,residential,Vancouver,False
+886,US,residential,Seattle,False
+887,GB,mobile,Birmingham,False
+888,US,residential,Chicago,False
+889,FR,residential,Lyon,False
+890,DE,datacenter,Frankfurt,True
+891,US,mobile,Dallas,False
+892,US,residential,Chicago,False
+893,US,residential,Chicago,False
+894,DE,residential,Munich,False
+895,US,residential,Los Angeles,False
+896,US,hosting,New York,True
+897,US,residential,Seattle,False
+898,FR,residential,Paris,False
+899,US,mobile,Chicago,False
+900,GB,datacenter,London,True
+901,US,datacenter,Seattle,True
+902,US,datacenter,Miami,True
+903,US,unknown,Seattle,True
+904,GB,residential,London,False
+905,NL,residential,Amsterdam,False
+906,US,hosting,Los Angeles,True
+907,CA,residential,Montreal,False
+908,US,datacenter,Dallas,True
+909,US,residential,Chicago,False
+910,US,residential,Seattle,False
+911,US,hosting,Miami,True
+912,US,residential,Miami,False
+913,ES,hosting,Valencia,True
+914,US,residential,Chicago,False
+915,FR,residential,Paris,False
+916,US,residential,Los Angeles,False
+917,US,residential,Chicago,False
+918,US,residential,Los Angeles,False
+919,DE,residential,Munich,False
+920,CA,residential,Toronto,False
+921,GB,residential,Manchester,False
+922,US,hosting,New York,True
+923,US,hosting,Seattle,True
+924,ES,mobile,Valencia,False
+925,NL,mobile,Amsterdam,False
+926,GB,residential,Manchester,False
+927,GB,mobile,London,False
+928,GB,residential,London,False
+929,CA,residential,Montreal,False
+930,CA,residential,Vancouver,False
+931,NL,mobile,Amsterdam,False
+932,DE,datacenter,Frankfurt,True
+933,GB,residential,Manchester,False
+934,US,residential,New York,False
+935,IT,residential,Rome,False
+936,US,datacenter,Miami,True
+937,NL,residential,Rotterdam,False
+938,GB,residential,Manchester,False
+939,US,residential,Dallas,False
+940,US,residential,Dallas,False
+941,ES,residential,Barcelona,False
+942,US,residential,Los Angeles,False
+943,FR,residential,Paris,False
+944,CA,residential,Vancouver,False
+945,US,residential,Dallas,False
+946,US,residential,New York,False
+947,US,residential,New York,False
+948,US,residential,Dallas,False
+949,ES,datacenter,Barcelona,True
+950,GB,mobile,London,False
+951,US,residential,Miami,False
+952,US,residential,Seattle,False
+953,US,residential,Seattle,False
+954,ES,unknown,Madrid,True
+955,CA,unknown,Toronto,True
+956,US,residential,Los Angeles,False
+957,GB,mobile,Birmingham,False
+958,IT,residential,Milan,False
+959,DE,datacenter,Berlin,True
+960,US,residential,Los Angeles,False
+961,DE,residential,Berlin,False
+962,GB,residential,Birmingham,False
+963,US,residential,Dallas,False
+964,ES,residential,Valencia,False
+965,ES,residential,Valencia,False
+966,CA,residential,Montreal,False
+967,US,residential,Los Angeles,False
+968,US,residential,Miami,False
+969,FR,datacenter,Lyon,True
+970,US,residential,Dallas,False
+971,CA,hosting,Vancouver,True
+972,US,residential,Chicago,False
+973,US,residential,Miami,False
+974,IT,residential,Milan,False
+975,US,residential,Chicago,False
+976,DE,mobile,Frankfurt,False
+977,FR,residential,Marseille,False
+978,IT,residential,Rome,False
+979,IT,residential,Rome,False
+980,US,hosting,Los Angeles,True
+981,NL,mobile,Amsterdam,False
+982,US,mobile,Chicago,False
+983,CA,residential,Montreal,False
+984,FR,mobile,Paris,False
+985,ES,mobile,Madrid,False
+986,US,residential,Los Angeles,False
+987,US,residential,Los Angeles,False
+988,GB,mobile,Birmingham,False
+989,US,mobile,New York,False
+990,GB,residential,London,False
+991,DE,residential,Berlin,False
+992,FR,residential,Lyon,False
+993,US,mobile,Dallas,False
+994,CA,mobile,Montreal,False
+995,US,residential,Miami,False
+996,DE,mobile,Munich,False
+997,US,datacenter,Chicago,True
+998,FR,residential,Paris,False
+999,US,residential,Los Angeles,False
+1000,US,residential,Chicago,False
+1001,DE,residential,Frankfurt,False
+1002,US,hosting,Chicago,True
+1003,US,residential,Seattle,False
+1004,CA,datacenter,Vancouver,True
+1005,US,residential,New York,False
+1006,US,residential,Seattle,False
+1007,US,residential,Los Angeles,False
+1008,US,residential,Chicago,False
+1009,GB,residential,Birmingham,False
+1010,US,residential,Miami,False
+1011,US,residential,Seattle,False
+1012,CA,residential,Toronto,False
+1013,NL,hosting,Rotterdam,True
+1014,US,residential,New York,False
+1015,NL,hosting,Amsterdam,True
+1016,US,residential,Seattle,False
+1017,FR,residential,Paris,False
+1018,US,datacenter,Chicago,True
+1019,IT,residential,Rome,False
+1020,DE,hosting,Berlin,True
+1021,US,residential,New York,False
+1022,US,residential,Los Angeles,False
+1023,US,hosting,Chicago,True
+1024,US,mobile,Miami,False
+1025,CA,datacenter,Montreal,True
+1026,US,residential,Miami,False
+1027,GB,residential,Manchester,False
+1028,US,residential,Dallas,False
+1029,US,unknown,New York,True
+1030,US,hosting,Dallas,True
+1031,US,residential,Seattle,False
+1032,US,residential,Chicago,False
+1033,GB,residential,Birmingham,False
+1034,DE,datacenter,Munich,True
+1035,US,datacenter,Chicago,True
+1036,US,residential,Miami,False
+1037,US,residential,Miami,False
+1038,NL,residential,Rotterdam,False
+1039,CA,residential,Vancouver,False
+1040,GB,residential,London,False
+1041,US,residential,Miami,False
+1042,US,residential,New York,False
+1043,US,mobile,Dallas,False
+1044,GB,residential,Birmingham,False
+1045,ES,unknown,Barcelona,True
+1046,US,residential,Miami,False
+1047,CA,residential,Vancouver,False
+1048,US,residential,New York,False
+1049,CA,residential,Toronto,False
+1050,CA,residential,Toronto,False
+1051,US,datacenter,Seattle,True
+1052,GB,hosting,Birmingham,True
+1053,US,residential,Miami,False
+1054,GB,residential,London,False
+1055,US,mobile,Seattle,False
+1056,US,residential,Chicago,False
+1057,US,residential,Miami,False
+1058,FR,residential,Paris,False
+1059,US,residential,Los Angeles,False
+1060,US,residential,Dallas,False
+1061,US,residential,Miami,False
+1062,US,residential,Seattle,False
+1063,CA,residential,Vancouver,False
+1064,DE,residential,Munich,False
+1065,IT,residential,Rome,False
+1066,NL,hosting,Rotterdam,True
+1067,US,mobile,Seattle,False
+1068,US,unknown,Dallas,True
+1069,US,residential,New York,False
+1070,FR,datacenter,Lyon,True
+1071,US,datacenter,Chicago,True
+1072,CA,mobile,Vancouver,False
+1073,GB,mobile,Manchester,False
+1074,US,residential,Chicago,False
+1075,CA,residential,Montreal,False
+1076,US,residential,New York,False
+1077,US,mobile,Los Angeles,False
+1078,US,residential,Chicago,False
+1079,US,datacenter,Dallas,True
+1080,US,hosting,Seattle,True
+1081,DE,residential,Munich,False
+1082,ES,mobile,Barcelona,False
+1083,ES,hosting,Valencia,True
+1084,US,hosting,Dallas,True
+1085,US,datacenter,Miami,True
+1086,US,residential,New York,False
+1087,GB,residential,Manchester,False
+1088,US,residential,New York,False
+1089,US,hosting,Chicago,True
+1090,US,mobile,Chicago,False
+1091,CA,residential,Vancouver,False
+1092,US,unknown,New York,True
+1093,NL,residential,Rotterdam,False
+1094,GB,mobile,Birmingham,False
+1095,US,mobile,New York,False
+1096,US,residential,Seattle,False
+1097,US,residential,Miami,False
+1098,US,residential,Dallas,False
+1099,US,mobile,Dallas,False
+1100,GB,residential,London,False
+1101,GB,residential,London,False
+1102,US,hosting,Miami,True
+1103,CA,residential,Vancouver,False
+1104,NL,mobile,Rotterdam,False
+1105,CA,residential,Montreal,False
+1106,NL,residential,Rotterdam,False
+1107,US,hosting,New York,True
+1108,US,residential,Los Angeles,False
+1109,US,residential,Chicago,False
+1110,ES,residential,Valencia,False
+1111,US,residential,Los Angeles,False
+1112,IT,hosting,Milan,True
+1113,US,residential,Dallas,False
+1114,US,residential,Seattle,False
+1115,US,hosting,Dallas,True
+1116,US,residential,New York,False
+1117,US,datacenter,New York,True
+1118,GB,mobile,Birmingham,False
+1119,US,residential,Miami,False
+1120,GB,residential,London,False
+1121,DE,mobile,Frankfurt,False
+1122,NL,residential,Amsterdam,False
+1123,US,residential,Chicago,False
+1124,US,hosting,Miami,True
+1125,US,mobile,New York,False
+1126,US,hosting,Miami,True
+1127,US,residential,Dallas,False
+1128,GB,residential,London,False
+1129,GB,hosting,London,True
+1130,FR,mobile,Paris,False
+1131,ES,mobile,Barcelona,False
+1132,US,residential,New York,False
+1133,IT,residential,Rome,False
+1134,US,residential,Dallas,False
+1135,FR,mobile,Marseille,False
+1136,US,mobile,Chicago,False
+1137,ES,hosting,Valencia,True
+1138,US,residential,Seattle,False
+1139,GB,residential,Manchester,False
+1140,US,mobile,Dallas,False
+1141,US,mobile,Dallas,False
+1142,US,residential,Dallas,False
+1143,GB,residential,London,False
+1144,US,residential,Dallas,False
+1145,US,residential,Miami,False
+1146,US,mobile,Los Angeles,False
+1147,CA,mobile,Vancouver,False
+1148,US,datacenter,Los Angeles,True
+1149,CA,residential,Montreal,False
+1150,NL,mobile,Amsterdam,False
+1151,ES,hosting,Madrid,True
+1152,US,hosting,Chicago,True
+1153,US,residential,Dallas,False
+1154,US,residential,Chicago,False
+1155,FR,hosting,Marseille,True
+1156,US,residential,Chicago,False
+1157,US,mobile,New York,False
+1158,US,hosting,Chicago,True
+1159,FR,residential,Marseille,False
+1160,IT,residential,Milan,False
+1161,DE,residential,Frankfurt,False
+1162,FR,hosting,Marseille,True
+1163,CA,mobile,Montreal,False
+1164,US,residential,Dallas,False
+1165,GB,residential,London,False
+1166,US,residential,Dallas,False
+1167,US,residential,Miami,False
+1168,GB,residential,Manchester,False
+1169,US,residential,Chicago,False
+1170,US,residential,Chicago,False
+1171,DE,datacenter,Frankfurt,True
+1172,CA,residential,Montreal,False
+1173,DE,hosting,Munich,True
+1174,US,residential,Dallas,False
+1175,US,residential,Chicago,False
+1176,US,residential,Los Angeles,False
+1177,US,hosting,Seattle,True
+1178,US,residential,Los Angeles,False
+1179,US,datacenter,Miami,True
+1180,US,residential,Dallas,False
+1181,US,hosting,Los Angeles,True
+1182,US,residential,Dallas,False
+1183,CA,hosting,Toronto,True
+1184,DE,datacenter,Munich,True
+1185,US,mobile,Seattle,False
+1186,DE,mobile,Munich,False
+1187,US,residential,Seattle,False
+1188,IT,mobile,Milan,False
+1189,US,residential,Dallas,False
+1190,FR,residential,Marseille,False
+1191,US,residential,Seattle,False
+1192,NL,hosting,Amsterdam,True
+1193,FR,residential,Lyon,False
+1194,US,residential,New York,False
+1195,US,residential,Los Angeles,False
+1196,US,unknown,Miami,True
+1197,US,unknown,Miami,True
+1198,US,residential,Chicago,False
+1199,US,residential,New York,False
+1200,US,hosting,Dallas,True
+1201,US,residential,New York,False
+1202,GB,residential,Birmingham,False
+1203,US,residential,Dallas,False
+1204,US,unknown,New York,True
+1205,US,residential,Seattle,False
+1206,US,residential,Los Angeles,False
+1207,US,residential,Dallas,False
+1208,US,hosting,Seattle,True
+1209,US,unknown,Los Angeles,True
+1210,US,residential,New York,False
+1211,FR,mobile,Lyon,False
+1212,NL,residential,Rotterdam,False
+1213,FR,residential,Lyon,False
+1214,US,residential,Miami,False
+1215,US,unknown,Seattle,True
+1216,GB,residential,Manchester,False
+1217,IT,residential,Rome,False
+1218,US,datacenter,Chicago,True
+1219,ES,datacenter,Valencia,True
+1220,GB,residential,Birmingham,False
+1221,IT,residential,Milan,False
+1222,US,mobile,Chicago,False
+1223,US,residential,Seattle,False
+1224,US,residential,Seattle,False
+1225,GB,residential,Manchester,False
+1226,GB,residential,Birmingham,False
+1227,ES,residential,Madrid,False
+1228,FR,mobile,Marseille,False
+1229,US,residential,New York,False
+1230,US,hosting,Los Angeles,True
+1231,US,unknown,Seattle,True
+1232,IT,residential,Milan,False
+1233,US,residential,Los Angeles,False
+1234,GB,residential,Birmingham,False
+1235,US,residential,New York,False
+1236,CA,residential,Vancouver,False
+1237,US,residential,New York,False
+1238,CA,residential,Montreal,False
+1239,FR,residential,Marseille,False
+1240,US,mobile,New York,False
+1241,US,residential,Dallas,False
+1242,IT,residential,Rome,False
+1243,US,residential,Seattle,False
+1244,US,residential,Chicago,False
+1245,US,mobile,New York,False
+1246,FR,residential,Paris,False
+1247,CA,residential,Vancouver,False
+1248,US,hosting,New York,True
+1249,US,residential,Chicago,False
+1250,NL,residential,Rotterdam,False
+1251,US,residential,Chicago,False
+1252,US,residential,Dallas,False
+1253,US,unknown,Los Angeles,True
+1254,US,residential,Los Angeles,False
+1255,US,hosting,Miami,True
+1256,GB,residential,Manchester,False
+1257,FR,residential,Marseille,False
+1258,US,mobile,Seattle,False
+1259,US,residential,Los Angeles,False
+1260,US,residential,Los Angeles,False
+1261,US,mobile,Los Angeles,False
+1262,DE,residential,Berlin,False
+1263,US,residential,Miami,False
+1264,US,residential,Dallas,False
+1265,US,residential,Miami,False
+1266,US,hosting,Seattle,True
+1267,US,datacenter,Los Angeles,True
+1268,US,unknown,Dallas,True
+1269,GB,hosting,Birmingham,True
+1270,US,residential,Los Angeles,False
+1271,FR,hosting,Paris,True
+1272,US,mobile,Dallas,False
+1273,CA,residential,Montreal,False
+1274,US,residential,Chicago,False
+1275,US,mobile,Dallas,False
+1276,US,residential,Chicago,False
+1277,US,mobile,Seattle,False
+1278,US,residential,New York,False
+1279,US,mobile,Dallas,False
+1280,US,residential,Chicago,False
+1281,GB,mobile,Birmingham,False
+1282,US,mobile,Miami,False
+1283,US,residential,Los Angeles,False
+1284,US,residential,New York,False
+1285,CA,residential,Vancouver,False
+1286,IT,residential,Milan,False
+1287,US,residential,Miami,False
+1288,US,residential,Chicago,False
+1289,US,mobile,Seattle,False
+1290,DE,residential,Munich,False
+1291,US,residential,Seattle,False
+1292,GB,mobile,Manchester,False
+1293,ES,mobile,Barcelona,False
+1294,DE,residential,Munich,False
+1295,CA,residential,Toronto,False
+1296,CA,residential,Vancouver,False
+1297,US,hosting,Dallas,True
+1298,US,mobile,New York,False
+1299,DE,hosting,Berlin,True
+1300,US,mobile,Dallas,False
+1301,CA,unknown,Montreal,True
+1302,US,residential,Chicago,False
+1303,US,residential,Miami,False
+1304,DE,mobile,Munich,False
+1305,US,residential,Seattle,False
+1306,FR,residential,Lyon,False
+1307,NL,residential,Amsterdam,False
+1308,FR,residential,Marseille,False
+1309,US,residential,Dallas,False
+1310,FR,residential,Lyon,False
+1311,US,datacenter,New York,True
+1312,US,datacenter,Miami,True
+1313,US,unknown,Seattle,True
+1314,US,residential,Seattle,False
+1315,US,residential,New York,False
+1316,US,residential,Miami,False
+1317,IT,residential,Milan,False
+1318,FR,residential,Lyon,False
+1319,GB,residential,London,False
+1320,US,residential,Miami,False
+1321,US,mobile,Chicago,False
+1322,US,residential,Los Angeles,False
+1323,GB,residential,Birmingham,False
+1324,NL,residential,Amsterdam,False
+1325,FR,residential,Marseille,False
+1326,ES,residential,Barcelona,False
+1327,US,residential,Seattle,False
+1328,US,mobile,Seattle,False
+1329,US,unknown,Seattle,True
+1330,US,residential,Seattle,False
+1331,DE,mobile,Berlin,False
+1332,ES,residential,Valencia,False
+1333,US,mobile,New York,False
+1334,FR,mobile,Marseille,False
+1335,US,datacenter,Seattle,True
+1336,GB,mobile,London,False
+1337,US,mobile,Chicago,False
+1338,US,residential,Dallas,False
+1339,DE,residential,Berlin,False
+1340,US,residential,Miami,False
+1341,US,residential,Chicago,False
+1342,GB,residential,Birmingham,False
+1343,US,residential,Los Angeles,False
+1344,FR,mobile,Paris,False
+1345,FR,hosting,Lyon,True
+1346,US,hosting,Chicago,True
+1347,US,residential,Seattle,False
+1348,US,residential,Dallas,False
+1349,US,datacenter,Los Angeles,True
+1350,US,mobile,Los Angeles,False
+1351,US,residential,Los Angeles,False
+1352,FR,datacenter,Marseille,True
+1353,US,residential,Chicago,False
+1354,US,hosting,Miami,True
+1355,GB,residential,Birmingham,False
+1356,GB,datacenter,Manchester,True
+1357,IT,mobile,Rome,False
+1358,GB,residential,Manchester,False
+1359,US,residential,Dallas,False
+1360,NL,mobile,Rotterdam,False
+1361,US,residential,Seattle,False
+1362,FR,residential,Lyon,False
+1363,US,residential,New York,False
+1364,US,mobile,Dallas,False
+1365,GB,residential,London,False
+1366,US,mobile,Los Angeles,False
+1367,US,residential,Los Angeles,False
+1368,GB,residential,Birmingham,False
+1369,US,residential,Seattle,False
+1370,US,residential,Seattle,False
+1371,US,residential,Dallas,False
+1372,FR,mobile,Marseille,False
+1373,US,datacenter,Chicago,True
+1374,CA,residential,Toronto,False
+1375,US,mobile,Dallas,False
+1376,US,residential,New York,False
+1377,US,mobile,Chicago,False
+1378,GB,residential,Birmingham,False
+1379,US,residential,New York,False
+1380,US,datacenter,Dallas,True
+1381,US,residential,Chicago,False
+1382,FR,datacenter,Marseille,True
+1383,DE,residential,Frankfurt,False
+1384,US,datacenter,Seattle,True
+1385,US,hosting,Chicago,True
+1386,GB,residential,Birmingham,False
+1387,FR,mobile,Lyon,False
+1388,US,residential,Seattle,False
+1389,CA,residential,Vancouver,False
+1390,FR,mobile,Paris,False
+1391,US,residential,Seattle,False
+1392,US,residential,Los Angeles,False
+1393,US,mobile,Dallas,False
+1394,NL,residential,Amsterdam,False
+1395,GB,mobile,Birmingham,False
+1396,US,datacenter,Miami,True
+1397,US,datacenter,Chicago,True
+1398,CA,residential,Montreal,False
+1399,US,residential,Los Angeles,False
+1400,US,residential,Seattle,False
+1401,US,residential,New York,False
+1402,US,residential,Seattle,False
+1403,US,residential,Dallas,False
+1404,GB,residential,Birmingham,False
+1405,GB,mobile,Manchester,False
+1406,CA,datacenter,Montreal,True
+1407,FR,unknown,Lyon,True
+1408,US,hosting,New York,True
+1409,US,residential,Los Angeles,False
+1410,US,residential,New York,False
+1411,US,residential,New York,False
+1412,ES,residential,Barcelona,False
+1413,US,residential,Dallas,False
+1414,US,hosting,New York,True
+1415,US,residential,New York,False
+1416,US,residential,Los Angeles,False
+1417,US,hosting,Miami,True
+1418,US,hosting,Los Angeles,True
+1419,US,residential,Dallas,False
+1420,US,residential,Dallas,False
+1421,US,mobile,Chicago,False
+1422,DE,residential,Frankfurt,False
+1423,US,residential,Seattle,False
+1424,DE,mobile,Frankfurt,False
+1425,US,residential,Miami,False
+1426,US,residential,Dallas,False
+1427,CA,residential,Montreal,False
+1428,IT,residential,Rome,False
+1429,US,residential,Dallas,False
+1430,GB,mobile,Birmingham,False
+1431,GB,mobile,London,False
+1432,CA,hosting,Vancouver,True
+1433,US,datacenter,Miami,True
+1434,CA,residential,Vancouver,False
+1435,US,datacenter,Chicago,True
+1436,US,mobile,New York,False
+1437,GB,datacenter,Birmingham,True
+1438,GB,datacenter,Manchester,True
+1439,ES,residential,Madrid,False
+1440,US,residential,Dallas,False
+1441,US,residential,Dallas,False
+1442,US,residential,Los Angeles,False
+1443,US,residential,Chicago,False
+1444,US,residential,New York,False
+1445,US,unknown,Seattle,True
+1446,US,residential,Chicago,False
+1447,GB,datacenter,Birmingham,True
+1448,US,unknown,Seattle,True
+1449,US,unknown,Chicago,True
+1450,DE,mobile,Berlin,False
+1451,US,residential,Dallas,False
+1452,US,residential,Chicago,False
+1453,US,datacenter,Los Angeles,True
+1454,DE,residential,Berlin,False
+1455,US,residential,Dallas,False
+1456,US,residential,New York,False
+1457,IT,residential,Rome,False
+1458,GB,mobile,Birmingham,False
+1459,GB,residential,Birmingham,False
+1460,US,residential,Miami,False
+1461,US,residential,New York,False
+1462,IT,datacenter,Rome,True
+1463,CA,mobile,Vancouver,False
+1464,US,residential,Los Angeles,False
+1465,NL,residential,Amsterdam,False
+1466,US,residential,Miami,False
+1467,US,residential,Los Angeles,False
+1468,CA,hosting,Toronto,True
+1469,US,residential,Miami,False
+1470,US,mobile,Los Angeles,False
+1471,FR,residential,Marseille,False
+1472,US,residential,Los Angeles,False
+1473,US,datacenter,Los Angeles,True
+1474,ES,residential,Barcelona,False
+1475,ES,mobile,Madrid,False
+1476,US,residential,Miami,False
+1477,US,mobile,New York,False
+1478,IT,datacenter,Milan,True
+1479,US,datacenter,Los Angeles,True
+1480,US,residential,Los Angeles,False
+1481,US,hosting,Miami,True
+1482,US,residential,Chicago,False
+1483,US,datacenter,Los Angeles,True
+1484,US,residential,New York,False
+1485,US,residential,Seattle,False
+1486,GB,mobile,London,False
+1487,US,mobile,Los Angeles,False
+1488,US,mobile,New York,False
+1489,DE,residential,Munich,False
+1490,CA,residential,Toronto,False
+1491,FR,residential,Marseille,False
+1492,US,residential,Chicago,False
+1493,US,residential,New York,False
+1494,US,unknown,Los Angeles,True
+1495,DE,residential,Munich,False
+1496,US,residential,New York,False
+1497,IT,mobile,Rome,False
+1498,FR,mobile,Marseille,False
+1499,US,mobile,Dallas,False
+1500,FR,mobile,Marseille,False
+1501,US,residential,New York,False
+1502,US,residential,Seattle,False
+1503,US,residential,New York,False
+1504,US,residential,Dallas,False
+1505,US,unknown,Dallas,True
+1506,US,mobile,Chicago,False
+1507,CA,datacenter,Montreal,True
+1508,US,residential,Miami,False
+1509,US,residential,New York,False
+1510,US,residential,Dallas,False
+1511,CA,residential,Montreal,False
+1512,US,datacenter,Los Angeles,True
+1513,FR,residential,Marseille,False
+1514,IT,mobile,Rome,False
+1515,ES,residential,Valencia,False
+1516,US,datacenter,Seattle,True
+1517,US,residential,Miami,False
+1518,US,residential,Chicago,False
+1519,FR,datacenter,Lyon,True
+1520,US,residential,Seattle,False
+1521,US,mobile,New York,False
+1522,CA,residential,Toronto,False
+1523,US,datacenter,Dallas,True
+1524,CA,datacenter,Vancouver,True
+1525,US,datacenter,Dallas,True
+1526,US,residential,Seattle,False
+1527,US,residential,New York,False
+1528,US,residential,Dallas,False
+1529,US,residential,Seattle,False
+1530,CA,residential,Vancouver,False
+1531,NL,residential,Amsterdam,False
+1532,GB,residential,London,False
+1533,US,residential,Chicago,False
+1534,US,mobile,Miami,False
+1535,US,residential,Los Angeles,False
+1536,FR,unknown,Paris,True
+1537,US,residential,Los Angeles,False
+1538,US,residential,Chicago,False
+1539,US,residential,Miami,False
+1540,NL,mobile,Rotterdam,False
+1541,US,residential,Dallas,False
+1542,DE,residential,Frankfurt,False
+1543,US,residential,Miami,False
+1544,US,mobile,Chicago,False
+1545,CA,residential,Vancouver,False
+1546,GB,residential,Birmingham,False
+1547,ES,hosting,Valencia,True
+1548,CA,residential,Vancouver,False
+1549,US,residential,New York,False
+1550,US,residential,Seattle,False
+1551,GB,residential,London,False
+1552,DE,residential,Frankfurt,False
+1553,NL,residential,Amsterdam,False
+1554,US,mobile,Dallas,False
+1555,GB,residential,Manchester,False
+1556,US,datacenter,Los Angeles,True
+1557,US,residential,Dallas,False
+1558,US,hosting,Chicago,True
+1559,DE,residential,Munich,False
+1560,ES,mobile,Barcelona,False
+1561,US,datacenter,Dallas,True
+1562,DE,residential,Frankfurt,False
+1563,US,datacenter,New York,True
+1564,US,residential,Chicago,False
+1565,GB,residential,Manchester,False
+1566,US,datacenter,Chicago,True
+1567,US,residential,Seattle,False
+1568,ES,mobile,Barcelona,False
+1569,CA,residential,Vancouver,False
+1570,NL,mobile,Amsterdam,False
+1571,FR,hosting,Marseille,True
+1572,FR,residential,Lyon,False
+1573,US,residential,New York,False
+1574,IT,residential,Rome,False
+1575,FR,mobile,Paris,False
+1576,US,residential,New York,False
+1577,ES,residential,Barcelona,False
+1578,DE,residential,Berlin,False
+1579,GB,residential,Birmingham,False
+1580,US,residential,Seattle,False
+1581,US,mobile,Chicago,False
+1582,GB,residential,London,False
+1583,US,residential,Miami,False
+1584,US,residential,New York,False
+1585,US,residential,Miami,False
+1586,FR,residential,Marseille,False
+1587,US,residential,Miami,False
+1588,CA,residential,Vancouver,False
+1589,DE,mobile,Frankfurt,False
+1590,US,residential,New York,False
+1591,US,datacenter,Dallas,True
+1592,US,residential,Chicago,False
+1593,NL,mobile,Rotterdam,False
+1594,US,residential,Seattle,False
+1595,CA,residential,Toronto,False
+1596,DE,mobile,Munich,False
+1597,US,residential,Miami,False
+1598,GB,hosting,Manchester,True
+1599,US,mobile,Chicago,False
+1600,US,residential,New York,False
+1601,US,residential,Miami,False
+1602,US,datacenter,Miami,True
+1603,US,residential,Los Angeles,False
+1604,US,residential,Los Angeles,False
+1605,FR,mobile,Marseille,False
+1606,US,residential,Dallas,False
+1607,GB,residential,London,False
+1608,US,residential,New York,False
+1609,US,residential,Chicago,False
+1610,GB,residential,Birmingham,False
+1611,CA,mobile,Vancouver,False
+1612,US,residential,New York,False
+1613,CA,mobile,Vancouver,False
+1614,US,datacenter,Miami,True
+1615,US,residential,Los Angeles,False
+1616,GB,mobile,Manchester,False
+1617,US,residential,Miami,False
+1618,US,residential,Miami,False
+1619,US,residential,Miami,False
+1620,US,residential,Seattle,False
+1621,CA,residential,Montreal,False
+1622,US,mobile,Miami,False
+1623,DE,residential,Berlin,False
+1624,US,datacenter,Miami,True
+1625,US,residential,Seattle,False
+1626,GB,residential,Birmingham,False
+1627,US,hosting,Chicago,True
+1628,ES,datacenter,Madrid,True
+1629,DE,datacenter,Berlin,True
+1630,US,mobile,Chicago,False
+1631,US,mobile,Seattle,False
+1632,US,residential,Chicago,False
+1633,DE,residential,Munich,False
+1634,US,mobile,Chicago,False
+1635,US,residential,New York,False
+1636,US,datacenter,Los Angeles,True
+1637,US,hosting,Los Angeles,True
+1638,US,residential,Miami,False
+1639,FR,residential,Marseille,False
+1640,DE,residential,Munich,False
+1641,DE,mobile,Berlin,False
+1642,FR,residential,Paris,False
+1643,US,residential,Seattle,False
+1644,IT,residential,Rome,False
+1645,US,residential,New York,False
+1646,US,mobile,Seattle,False
+1647,US,mobile,Miami,False
+1648,US,residential,Los Angeles,False
+1649,US,hosting,Dallas,True
+1650,GB,residential,Manchester,False
+1651,US,datacenter,Dallas,True
+1652,CA,unknown,Vancouver,True
+1653,GB,residential,London,False
+1654,ES,residential,Barcelona,False
+1655,DE,residential,Munich,False
+1656,US,residential,Seattle,False
+1657,IT,residential,Milan,False
+1658,US,mobile,Miami,False
+1659,US,residential,Miami,False
+1660,US,mobile,New York,False
+1661,US,residential,New York,False
+1662,US,residential,Los Angeles,False
+1663,CA,mobile,Toronto,False
+1664,US,residential,Miami,False
+1665,US,residential,New York,False
+1666,US,residential,Seattle,False
+1667,US,residential,New York,False
+1668,US,residential,Chicago,False
+1669,CA,mobile,Vancouver,False
+1670,US,residential,Seattle,False
+1671,US,mobile,Dallas,False
+1672,US,datacenter,Dallas,True
+1673,US,residential,Miami,False
+1674,US,residential,Dallas,False
+1675,US,mobile,Dallas,False
+1676,US,mobile,Chicago,False
+1677,US,residential,Los Angeles,False
+1678,US,residential,Miami,False
+1679,GB,residential,London,False
+1680,US,residential,Chicago,False
+1681,CA,residential,Vancouver,False
+1682,CA,datacenter,Toronto,True
+1683,US,residential,Chicago,False
+1684,US,mobile,Seattle,False
+1685,CA,mobile,Montreal,False
+1686,US,hosting,Miami,True
+1687,US,hosting,Dallas,True
+1688,CA,residential,Montreal,False
+1689,CA,residential,Montreal,False
+1690,US,residential,Chicago,False
+1691,FR,mobile,Paris,False
+1692,US,residential,Los Angeles,False
+1693,US,residential,Dallas,False
+1694,GB,hosting,Birmingham,True
+1695,NL,residential,Amsterdam,False
+1696,GB,residential,London,False
+1697,ES,hosting,Madrid,True
+1698,US,residential,Chicago,False
+1699,US,residential,Los Angeles,False
+1700,US,hosting,Los Angeles,True
+1701,GB,residential,Manchester,False
+1702,US,residential,Chicago,False
+1703,US,residential,Chicago,False
+1704,US,datacenter,New York,True
+1705,GB,residential,London,False
+1706,FR,residential,Lyon,False
+1707,US,residential,Seattle,False
+1708,US,residential,Dallas,False
+1709,US,residential,Los Angeles,False
+1710,US,residential,Los Angeles,False
+1711,US,unknown,Dallas,True
+1712,DE,residential,Frankfurt,False
+1713,DE,residential,Frankfurt,False
+1714,US,residential,Los Angeles,False
+1715,US,residential,Miami,False
+1716,US,residential,Miami,False
+1717,US,residential,Seattle,False
+1718,US,datacenter,Chicago,True
+1719,US,residential,New York,False
+1720,US,residential,Dallas,False
+1721,CA,residential,Montreal,False
+1722,GB,residential,London,False
+1723,US,mobile,Dallas,False
+1724,DE,residential,Berlin,False
+1725,US,mobile,Dallas,False
+1726,US,datacenter,New York,True
+1727,CA,residential,Vancouver,False
+1728,US,hosting,Miami,True
+1729,GB,residential,Manchester,False
+1730,FR,mobile,Marseille,False
+1731,US,residential,Dallas,False
+1732,US,residential,Seattle,False
+1733,US,residential,Seattle,False
+1734,US,residential,Dallas,False
+1735,US,unknown,Chicago,True
+1736,CA,residential,Toronto,False
+1737,US,hosting,Dallas,True
+1738,US,hosting,New York,True
+1739,US,residential,Chicago,False
+1740,US,residential,Los Angeles,False
+1741,US,residential,Miami,False
+1742,GB,mobile,Manchester,False
+1743,NL,residential,Rotterdam,False
+1744,US,residential,New York,False
+1745,CA,residential,Vancouver,False
+1746,DE,datacenter,Berlin,True
+1747,US,residential,Los Angeles,False
+1748,US,mobile,Dallas,False
+1749,NL,residential,Rotterdam,False
+1750,ES,mobile,Valencia,False
+1751,US,hosting,New York,True
+1752,GB,residential,Manchester,False
+1753,CA,residential,Vancouver,False
+1754,CA,mobile,Montreal,False
+1755,FR,unknown,Lyon,True
+1756,GB,mobile,London,False
+1757,US,datacenter,Chicago,True
+1758,FR,mobile,Paris,False
+1759,US,residential,New York,False
+1760,GB,mobile,Birmingham,False
+1761,GB,residential,Birmingham,False
+1762,FR,residential,Paris,False
+1763,IT,residential,Rome,False
+1764,CA,hosting,Vancouver,True
+1765,US,hosting,Chicago,True
+1766,CA,residential,Montreal,False
+1767,GB,mobile,Birmingham,False
+1768,GB,datacenter,London,True
+1769,US,residential,Los Angeles,False
+1770,US,residential,New York,False
+1771,US,residential,Los Angeles,False
+1772,US,residential,Chicago,False
+1773,CA,mobile,Toronto,False
+1774,FR,residential,Paris,False
+1775,ES,residential,Valencia,False
+1776,US,residential,Los Angeles,False
+1777,DE,residential,Frankfurt,False
+1778,GB,residential,London,False
+1779,US,residential,Los Angeles,False
+1780,US,mobile,Seattle,False
+1781,GB,residential,Manchester,False
+1782,US,residential,Dallas,False
+1783,US,mobile,Miami,False
+1784,US,hosting,Miami,True
+1785,DE,mobile,Munich,False
+1786,CA,hosting,Montreal,True
+1787,FR,unknown,Marseille,True
+1788,DE,hosting,Frankfurt,True
+1789,IT,unknown,Milan,True
+1790,FR,mobile,Marseille,False
+1791,US,hosting,Chicago,True
+1792,NL,residential,Amsterdam,False
+1793,US,residential,Dallas,False
+1794,CA,unknown,Toronto,True
+1795,NL,residential,Rotterdam,False
+1796,US,hosting,Dallas,True
+1797,FR,residential,Marseille,False
+1798,NL,residential,Rotterdam,False
+1799,FR,datacenter,Lyon,True
+1800,DE,residential,Frankfurt,False
+1801,US,datacenter,New York,True
+1802,US,residential,Chicago,False
+1803,DE,unknown,Frankfurt,True
+1804,US,mobile,New York,False
+1805,ES,residential,Barcelona,False
+1806,US,residential,Dallas,False
+1807,CA,residential,Vancouver,False
+1808,US,unknown,New York,True
+1809,US,residential,New York,False
+1810,CA,residential,Vancouver,False
+1811,CA,hosting,Vancouver,True
+1812,US,unknown,New York,True
+1813,US,datacenter,Seattle,True
+1814,US,mobile,New York,False
+1815,FR,residential,Marseille,False
+1816,US,residential,Miami,False
+1817,GB,hosting,Birmingham,True
+1818,US,residential,Dallas,False
+1819,NL,residential,Rotterdam,False
+1820,US,residential,Miami,False
+1821,US,residential,Miami,False
+1822,US,datacenter,Seattle,True
+1823,DE,residential,Berlin,False
+1824,ES,mobile,Barcelona,False
+1825,FR,mobile,Marseille,False
+1826,GB,hosting,Birmingham,True
+1827,US,residential,Los Angeles,False
+1828,US,residential,Chicago,False
+1829,NL,mobile,Rotterdam,False
+1830,CA,mobile,Montreal,False
+1831,US,residential,Los Angeles,False
+1832,GB,residential,London,False
+1833,US,residential,Dallas,False
+1834,ES,residential,Madrid,False
+1835,GB,mobile,Manchester,False
+1836,US,residential,Seattle,False
+1837,US,residential,New York,False
+1838,FR,residential,Marseille,False
+1839,US,unknown,Seattle,True
+1840,US,datacenter,Los Angeles,True
+1841,US,residential,New York,False
+1842,US,residential,Los Angeles,False
+1843,US,mobile,Seattle,False
+1844,GB,residential,Manchester,False
+1845,NL,mobile,Rotterdam,False
+1846,DE,mobile,Frankfurt,False
+1847,CA,residential,Montreal,False
+1848,FR,residential,Marseille,False
+1849,ES,residential,Madrid,False
+1850,GB,unknown,Manchester,True
+1851,US,datacenter,Chicago,True
+1852,US,hosting,Chicago,True
+1853,US,residential,Dallas,False
+1854,IT,residential,Milan,False
+1855,US,mobile,Chicago,False
+1856,DE,residential,Frankfurt,False
+1857,DE,mobile,Frankfurt,False
+1858,GB,mobile,London,False
+1859,US,unknown,Seattle,True
+1860,US,residential,Seattle,False
+1861,DE,mobile,Munich,False
+1862,GB,hosting,London,True
+1863,US,mobile,Chicago,False
+1864,US,residential,New York,False
+1865,US,residential,Miami,False
+1866,US,unknown,Seattle,True
+1867,CA,residential,Vancouver,False
+1868,US,unknown,Chicago,True
+1869,NL,residential,Rotterdam,False
+1870,NL,datacenter,Amsterdam,True
+1871,CA,residential,Vancouver,False
+1872,FR,hosting,Paris,True
+1873,DE,residential,Frankfurt,False
+1874,DE,datacenter,Frankfurt,True
+1875,US,residential,Los Angeles,False
+1876,US,residential,Chicago,False
+1877,US,datacenter,Chicago,True
+1878,NL,residential,Rotterdam,False
+1879,FR,mobile,Paris,False
+1880,US,residential,Miami,False
+1881,US,residential,Seattle,False
+1882,CA,residential,Toronto,False
+1883,US,residential,Chicago,False
+1884,US,residential,Miami,False
+1885,DE,residential,Munich,False
+1886,US,residential,Seattle,False
+1887,US,residential,Chicago,False
+1888,ES,mobile,Madrid,False
+1889,DE,mobile,Frankfurt,False
+1890,US,residential,Seattle,False
+1891,ES,mobile,Valencia,False
+1892,ES,residential,Valencia,False
+1893,US,residential,Miami,False
+1894,US,datacenter,New York,True
+1895,US,residential,Seattle,False
+1896,ES,residential,Valencia,False
+1897,FR,residential,Lyon,False
+1898,US,mobile,Miami,False
+1899,US,residential,Chicago,False
+1900,GB,residential,London,False
+1901,US,residential,Chicago,False
+1902,GB,residential,Manchester,False
+1903,US,mobile,Los Angeles,False
+1904,US,mobile,Los Angeles,False
+1905,US,residential,Chicago,False
+1906,NL,residential,Rotterdam,False
+1907,ES,residential,Madrid,False
+1908,ES,hosting,Madrid,True
+1909,ES,residential,Madrid,False
+1910,US,mobile,Los Angeles,False
+1911,ES,residential,Madrid,False
+1912,US,residential,Chicago,False
+1913,FR,hosting,Paris,True
+1914,US,residential,Miami,False
+1915,US,mobile,Miami,False
+1916,US,unknown,Seattle,True
+1917,US,residential,Miami,False
+1918,GB,residential,London,False
+1919,CA,residential,Montreal,False
+1920,DE,datacenter,Munich,True
+1921,US,hosting,Miami,True
+1922,GB,mobile,London,False
+1923,DE,residential,Frankfurt,False
+1924,US,residential,Dallas,False
+1925,US,mobile,Los Angeles,False
+1926,ES,datacenter,Madrid,True
+1927,GB,residential,London,False
+1928,US,mobile,Seattle,False
+1929,US,unknown,Miami,True
+1930,US,datacenter,Los Angeles,True
+1931,US,residential,Seattle,False
+1932,US,residential,Dallas,False
+1933,US,residential,New York,False
+1934,US,mobile,Dallas,False
+1935,US,residential,Chicago,False
+1936,FR,residential,Marseille,False
+1937,US,mobile,Seattle,False
+1938,CA,datacenter,Toronto,True
+1939,US,residential,Dallas,False
+1940,US,residential,Miami,False
+1941,US,datacenter,Chicago,True
+1942,US,mobile,Seattle,False
+1943,IT,datacenter,Milan,True
+1944,US,residential,Los Angeles,False
+1945,US,residential,Miami,False
+1946,US,unknown,Los Angeles,True
+1947,US,mobile,Chicago,False
+1948,CA,residential,Vancouver,False
+1949,US,hosting,Los Angeles,True
+1950,US,unknown,Chicago,True
+1951,US,residential,Seattle,False
+1952,US,hosting,Miami,True
+1953,DE,residential,Munich,False
+1954,US,residential,Dallas,False
+1955,US,residential,Chicago,False
+1956,US,residential,Dallas,False
+1957,US,residential,Miami,False
+1958,NL,mobile,Rotterdam,False
+1959,US,hosting,Los Angeles,True
+1960,CA,residential,Toronto,False
+1961,US,residential,Miami,False
+1962,US,residential,Los Angeles,False
+1963,US,residential,Chicago,False
+1964,GB,mobile,London,False
+1965,DE,residential,Frankfurt,False
+1966,CA,residential,Vancouver,False
+1967,US,hosting,Chicago,True
+1968,DE,datacenter,Frankfurt,True
+1969,US,residential,New York,False
+1970,IT,residential,Rome,False
+1971,US,hosting,Chicago,True
+1972,US,mobile,New York,False
+1973,US,datacenter,Los Angeles,True
+1974,US,residential,Chicago,False
+1975,US,hosting,Dallas,True
+1976,US,mobile,Miami,False
+1977,US,mobile,Los Angeles,False
+1978,ES,residential,Barcelona,False
+1979,US,mobile,New York,False
+1980,US,residential,Los Angeles,False
+1981,DE,residential,Munich,False
+1982,US,residential,Chicago,False
+1983,FR,residential,Paris,False
+1984,GB,residential,Manchester,False
+1985,US,mobile,New York,False
+1986,US,datacenter,Dallas,True
+1987,US,residential,Miami,False
+1988,US,datacenter,Chicago,True
+1989,DE,residential,Berlin,False
+1990,NL,hosting,Rotterdam,True
+1991,GB,residential,London,False
+1992,US,residential,Chicago,False
+1993,NL,datacenter,Amsterdam,True
+1994,FR,residential,Paris,False
+1995,GB,residential,Manchester,False
+1996,US,residential,New York,False
+1997,US,datacenter,Seattle,True
+1998,US,residential,Seattle,False
+1999,US,residential,Chicago,False
+2000,US,residential,Los Angeles,False
+2001,NL,residential,Amsterdam,False
+2002,GB,residential,London,False
+2003,GB,hosting,Manchester,True
+2004,US,residential,Dallas,False
+2005,US,residential,Seattle,False
+2006,US,residential,Los Angeles,False
+2007,US,mobile,Seattle,False
+2008,US,residential,Dallas,False
+2009,US,mobile,Dallas,False
+2010,US,residential,Miami,False
+2011,US,mobile,New York,False
+2012,US,residential,New York,False
+2013,US,residential,New York,False
+2014,FR,datacenter,Lyon,True
+2015,CA,mobile,Toronto,False
+2016,CA,mobile,Toronto,False
+2017,US,residential,Miami,False
+2018,GB,residential,Birmingham,False
+2019,GB,datacenter,Birmingham,True
+2020,NL,residential,Rotterdam,False
+2021,US,residential,New York,False
+2022,DE,datacenter,Munich,True
+2023,IT,residential,Rome,False
+2024,US,residential,Chicago,False
+2025,US,datacenter,New York,True
+2026,US,unknown,New York,True
+2027,FR,residential,Paris,False
+2028,US,residential,Dallas,False
+2029,CA,residential,Montreal,False
+2030,ES,residential,Valencia,False
+2031,US,mobile,Dallas,False
+2032,US,residential,New York,False
+2033,IT,residential,Rome,False
+2034,FR,residential,Lyon,False
+2035,GB,residential,Birmingham,False
+2036,US,residential,Miami,False
+2037,FR,residential,Paris,False
+2038,ES,mobile,Valencia,False
+2039,GB,residential,Birmingham,False
+2040,US,residential,Miami,False
+2041,CA,residential,Toronto,False
+2042,US,unknown,Seattle,True
+2043,US,residential,Los Angeles,False
+2044,DE,residential,Munich,False
+2045,US,residential,Dallas,False
+2046,US,unknown,New York,True
+2047,US,residential,Miami,False
+2048,US,residential,Chicago,False
+2049,US,residential,Los Angeles,False
+2050,US,residential,Miami,False
+2051,US,residential,Dallas,False
+2052,US,mobile,Los Angeles,False
+2053,US,mobile,Seattle,False
+2054,US,mobile,Seattle,False
+2055,US,datacenter,New York,True
+2056,FR,residential,Marseille,False
+2057,US,residential,Chicago,False
+2058,CA,datacenter,Toronto,True
+2059,CA,residential,Montreal,False
+2060,US,hosting,Miami,True
+2061,US,hosting,Miami,True
+2062,FR,residential,Marseille,False
+2063,US,mobile,Miami,False
+2064,US,residential,New York,False
+2065,DE,residential,Munich,False
+2066,US,datacenter,Dallas,True
+2067,DE,residential,Berlin,False
+2068,US,residential,Seattle,False
+2069,CA,residential,Vancouver,False
+2070,DE,residential,Munich,False
+2071,US,residential,Chicago,False
+2072,US,mobile,Seattle,False
+2073,GB,mobile,London,False
+2074,DE,mobile,Munich,False
+2075,US,residential,New York,False
+2076,US,residential,Chicago,False
+2077,US,residential,Los Angeles,False
+2078,CA,hosting,Montreal,True
+2079,ES,residential,Valencia,False
+2080,GB,residential,Birmingham,False
+2081,DE,residential,Berlin,False
+2082,FR,residential,Marseille,False
+2083,US,datacenter,Seattle,True
+2084,US,residential,Chicago,False
+2085,US,mobile,Los Angeles,False
+2086,CA,unknown,Toronto,True
+2087,US,hosting,Chicago,True
+2088,CA,residential,Montreal,False
+2089,US,residential,Chicago,False
+2090,DE,mobile,Frankfurt,False
+2091,NL,unknown,Amsterdam,True
+2092,US,mobile,Seattle,False
+2093,US,residential,Dallas,False
+2094,FR,residential,Marseille,False
+2095,US,residential,Dallas,False
+2096,US,residential,Seattle,False
+2097,GB,residential,London,False
+2098,GB,mobile,London,False
+2099,CA,residential,Toronto,False
+2100,NL,residential,Rotterdam,False
+2101,NL,residential,Amsterdam,False
+2102,FR,residential,Lyon,False
+2103,US,residential,Los Angeles,False
+2104,US,hosting,New York,True
+2105,FR,datacenter,Paris,True
+2106,GB,residential,London,False
+2107,US,mobile,Chicago,False
+2108,US,residential,Chicago,False
+2109,FR,datacenter,Marseille,True
+2110,US,residential,Dallas,False
+2111,NL,residential,Rotterdam,False
+2112,CA,residential,Vancouver,False
+2113,DE,residential,Berlin,False
+2114,US,residential,Seattle,False
+2115,CA,datacenter,Toronto,True
+2116,GB,residential,Manchester,False
+2117,US,residential,Chicago,False
+2118,US,mobile,New York,False
+2119,CA,mobile,Montreal,False
+2120,US,residential,Chicago,False
+2121,FR,residential,Lyon,False
+2122,FR,hosting,Paris,True
+2123,US,mobile,Chicago,False
+2124,FR,mobile,Lyon,False
+2125,GB,residential,Manchester,False
+2126,US,residential,Seattle,False
+2127,US,residential,Dallas,False
+2128,US,residential,Dallas,False
+2129,US,datacenter,Chicago,True
+2130,US,mobile,Los Angeles,False
+2131,US,mobile,Dallas,False
+2132,US,residential,Seattle,False
+2133,GB,residential,Manchester,False
+2134,CA,mobile,Vancouver,False
+2135,IT,datacenter,Milan,True
+2136,US,residential,New York,False
+2137,US,mobile,Seattle,False
+2138,US,residential,Dallas,False
+2139,US,residential,New York,False
+2140,CA,residential,Vancouver,False
+2141,US,residential,Miami,False
+2142,US,residential,Los Angeles,False
+2143,CA,mobile,Montreal,False
+2144,US,hosting,Chicago,True
+2145,US,residential,Chicago,False
+2146,DE,datacenter,Berlin,True
+2147,FR,residential,Paris,False
+2148,US,hosting,Chicago,True
+2149,DE,residential,Frankfurt,False
+2150,US,residential,Chicago,False
+2151,US,datacenter,Chicago,True
+2152,US,datacenter,Dallas,True
+2153,CA,residential,Montreal,False
+2154,US,datacenter,Seattle,True
+2155,CA,residential,Vancouver,False
+2156,IT,datacenter,Rome,True
+2157,DE,mobile,Frankfurt,False
+2158,ES,residential,Barcelona,False
+2159,US,datacenter,Chicago,True
+2160,US,residential,Dallas,False
+2161,US,residential,New York,False
+2162,US,residential,Seattle,False
+2163,US,hosting,Chicago,True
+2164,CA,residential,Montreal,False
+2165,US,residential,Dallas,False
+2166,CA,mobile,Vancouver,False
+2167,US,mobile,Seattle,False
+2168,US,mobile,New York,False
+2169,US,hosting,New York,True
+2170,US,residential,Seattle,False
+2171,IT,hosting,Milan,True
+2172,US,mobile,Chicago,False
+2173,GB,mobile,Birmingham,False
+2174,FR,residential,Marseille,False
+2175,US,residential,Seattle,False
+2176,ES,residential,Madrid,False
+2177,US,mobile,New York,False
+2178,NL,residential,Amsterdam,False
+2179,US,residential,Miami,False
+2180,CA,mobile,Montreal,False
+2181,DE,datacenter,Munich,True
+2182,US,residential,New York,False
+2183,US,residential,Los Angeles,False
+2184,US,mobile,New York,False
+2185,US,residential,Los Angeles,False
+2186,US,hosting,Seattle,True
+2187,FR,datacenter,Lyon,True
+2188,US,mobile,Chicago,False
+2189,US,residential,Dallas,False
+2190,US,residential,Miami,False
+2191,US,datacenter,New York,True
+2192,ES,residential,Valencia,False
+2193,US,datacenter,Los Angeles,True
+2194,US,residential,Seattle,False
+2195,US,datacenter,Dallas,True
+2196,US,residential,Chicago,False
+2197,US,residential,Chicago,False
+2198,US,mobile,Dallas,False
+2199,US,datacenter,New York,True
+2200,DE,mobile,Frankfurt,False
+2201,US,residential,Los Angeles,False
+2202,US,residential,Miami,False
+2203,US,datacenter,Chicago,True
+2204,US,residential,Dallas,False
+2205,US,datacenter,Chicago,True
+2206,US,unknown,Seattle,True
+2207,US,mobile,Chicago,False
+2208,FR,residential,Paris,False
+2209,US,datacenter,New York,True
+2210,US,residential,New York,False
+2211,CA,residential,Montreal,False
+2212,US,residential,Los Angeles,False
+2213,GB,residential,Manchester,False
+2214,US,datacenter,Miami,True
+2215,US,residential,Dallas,False
+2216,DE,residential,Frankfurt,False
+2217,US,residential,New York,False
+2218,IT,mobile,Milan,False
+2219,CA,residential,Vancouver,False
+2220,GB,residential,Birmingham,False
+2221,US,residential,Dallas,False
+2222,FR,residential,Paris,False
+2223,US,residential,Miami,False
+2224,NL,unknown,Rotterdam,True
+2225,US,datacenter,Seattle,True
+2226,FR,residential,Lyon,False
+2227,CA,mobile,Toronto,False
+2228,DE,residential,Berlin,False
+2229,US,datacenter,Los Angeles,True
+2230,US,residential,New York,False
+2231,FR,residential,Lyon,False
+2232,US,datacenter,Los Angeles,True
+2233,GB,datacenter,Birmingham,True
+2234,IT,residential,Milan,False
+2235,US,residential,New York,False
+2236,US,hosting,Seattle,True
+2237,US,residential,Chicago,False
+2238,US,residential,Seattle,False
+2239,CA,datacenter,Vancouver,True
+2240,US,residential,Seattle,False
+2241,US,residential,New York,False
+2242,IT,datacenter,Milan,True
+2243,US,residential,Chicago,False
+2244,FR,mobile,Paris,False
+2245,US,datacenter,Seattle,True
+2246,US,residential,Seattle,False
+2247,US,residential,Seattle,False
+2248,US,unknown,Seattle,True
+2249,GB,residential,London,False
+2250,US,unknown,Chicago,True
+2251,CA,residential,Montreal,False
+2252,US,residential,Los Angeles,False
+2253,GB,mobile,London,False
+2254,US,hosting,Los Angeles,True
+2255,GB,datacenter,London,True
+2256,US,residential,Los Angeles,False
+2257,US,residential,Dallas,False
+2258,CA,residential,Toronto,False
+2259,FR,residential,Lyon,False
+2260,DE,mobile,Frankfurt,False
+2261,US,hosting,Miami,True
+2262,ES,mobile,Barcelona,False
+2263,US,residential,Dallas,False
+2264,US,residential,Miami,False
+2265,GB,residential,London,False
+2266,FR,mobile,Marseille,False
+2267,CA,datacenter,Toronto,True
+2268,NL,mobile,Amsterdam,False
+2269,US,mobile,Chicago,False
+2270,ES,hosting,Barcelona,True
+2271,US,hosting,Seattle,True
+2272,US,datacenter,Seattle,True
+2273,DE,residential,Munich,False
+2274,DE,mobile,Frankfurt,False
+2275,US,residential,Dallas,False
+2276,IT,mobile,Milan,False
+2277,US,mobile,Miami,False
+2278,US,mobile,New York,False
+2279,FR,datacenter,Paris,True
+2280,DE,hosting,Munich,True
+2281,GB,mobile,Birmingham,False
+2282,FR,hosting,Paris,True
+2283,US,mobile,Dallas,False
+2284,US,residential,Dallas,False
+2285,NL,residential,Rotterdam,False
+2286,CA,residential,Toronto,False
+2287,ES,residential,Valencia,False
+2288,ES,residential,Valencia,False
+2289,GB,mobile,Birmingham,False
+2290,CA,datacenter,Toronto,True
+2291,US,residential,Los Angeles,False
+2292,US,datacenter,Dallas,True
+2293,GB,residential,Birmingham,False
+2294,DE,hosting,Berlin,True
+2295,US,datacenter,New York,True
+2296,US,mobile,Miami,False
+2297,US,residential,Los Angeles,False
+2298,US,residential,Chicago,False
+2299,GB,mobile,London,False
+2300,CA,residential,Toronto,False
+2301,US,residential,Chicago,False
+2302,US,residential,Seattle,False
+2303,US,mobile,Los Angeles,False
+2304,DE,residential,Munich,False
+2305,US,mobile,Miami,False
+2306,CA,datacenter,Vancouver,True
+2307,US,mobile,New York,False
+2308,US,residential,Chicago,False
+2309,US,hosting,Los Angeles,True
+2310,NL,residential,Rotterdam,False
+2311,US,residential,Los Angeles,False
+2312,US,residential,Seattle,False
+2313,US,residential,Chicago,False
+2314,FR,mobile,Marseille,False
+2315,US,residential,Miami,False
+2316,US,mobile,New York,False
+2317,US,mobile,Miami,False
+2318,IT,residential,Rome,False
+2319,IT,residential,Rome,False
+2320,US,datacenter,Los Angeles,True
+2321,DE,residential,Frankfurt,False
+2322,US,residential,Miami,False
+2323,US,residential,Seattle,False
+2324,GB,residential,Birmingham,False
+2325,US,residential,Chicago,False
+2326,US,residential,Miami,False
+2327,ES,mobile,Madrid,False
+2328,US,datacenter,New York,True
+2329,US,residential,New York,False
+2330,DE,residential,Berlin,False
+2331,US,residential,Seattle,False
+2332,US,residential,Miami,False
+2333,US,residential,Chicago,False
+2334,US,residential,Seattle,False
+2335,US,hosting,Los Angeles,True
+2336,US,hosting,Miami,True
+2337,US,residential,Dallas,False
+2338,NL,residential,Amsterdam,False
+2339,US,residential,Dallas,False
+2340,CA,hosting,Montreal,True
+2341,US,residential,Miami,False
+2342,ES,residential,Barcelona,False
+2343,DE,mobile,Frankfurt,False
+2344,US,mobile,Chicago,False
+2345,US,residential,Dallas,False
+2346,US,datacenter,Los Angeles,True
+2347,US,mobile,Seattle,False
+2348,IT,residential,Milan,False
+2349,US,residential,Chicago,False
+2350,US,unknown,Dallas,True
+2351,US,mobile,New York,False
+2352,US,residential,Seattle,False
+2353,GB,residential,London,False
+2354,US,residential,Los Angeles,False
+2355,US,mobile,Dallas,False
+2356,US,residential,Dallas,False
+2357,US,residential,Dallas,False
+2358,US,residential,Dallas,False
+2359,IT,unknown,Rome,True
+2360,DE,datacenter,Munich,True
+2361,ES,residential,Valencia,False
+2362,US,residential,Los Angeles,False
+2363,FR,residential,Lyon,False
+2364,US,residential,Seattle,False
+2365,US,mobile,Chicago,False
+2366,US,mobile,Seattle,False
+2367,DE,residential,Munich,False
+2368,US,mobile,Dallas,False
+2369,US,datacenter,Los Angeles,True
+2370,FR,residential,Lyon,False
+2371,GB,mobile,Birmingham,False
+2372,NL,datacenter,Amsterdam,True
+2373,US,residential,Chicago,False
+2374,US,mobile,Los Angeles,False
+2375,CA,residential,Vancouver,False
+2376,US,mobile,New York,False
+2377,US,residential,Chicago,False
+2378,US,datacenter,Dallas,True
+2379,FR,residential,Paris,False
+2380,US,residential,Los Angeles,False
+2381,CA,hosting,Toronto,True
+2382,US,hosting,New York,True
+2383,US,residential,Chicago,False
+2384,US,residential,Dallas,False
+2385,US,residential,Miami,False
+2386,US,residential,Dallas,False
+2387,ES,mobile,Madrid,False
+2388,ES,residential,Madrid,False
+2389,GB,residential,Manchester,False
+2390,US,mobile,Miami,False
+2391,US,mobile,Seattle,False
+2392,GB,hosting,Manchester,True
+2393,US,residential,Los Angeles,False
+2394,CA,hosting,Toronto,True
+2395,ES,mobile,Barcelona,False
+2396,US,residential,Miami,False
+2397,CA,mobile,Vancouver,False
+2398,ES,mobile,Barcelona,False
+2399,US,residential,Chicago,False
+2400,DE,residential,Munich,False
+2401,DE,mobile,Berlin,False
+2402,ES,residential,Madrid,False
+2403,FR,residential,Lyon,False
+2404,GB,unknown,Birmingham,True
+2405,CA,residential,Vancouver,False
+2406,US,mobile,Los Angeles,False
+2407,GB,hosting,London,True
+2408,US,residential,Miami,False
+2409,US,residential,Chicago,False
+2410,GB,residential,London,False
+2411,GB,residential,London,False
+2412,US,residential,Chicago,False
+2413,US,mobile,Dallas,False
+2414,US,datacenter,Miami,True
+2415,US,residential,Seattle,False
+2416,US,residential,Seattle,False
+2417,US,datacenter,Dallas,True
+2418,GB,mobile,Manchester,False
+2419,US,residential,Miami,False
+2420,US,residential,New York,False
+2421,ES,datacenter,Madrid,True
+2422,GB,residential,Manchester,False
+2423,US,residential,Los Angeles,False
+2424,US,residential,Chicago,False
+2425,DE,residential,Frankfurt,False
+2426,US,residential,Chicago,False
+2427,GB,mobile,Manchester,False
+2428,US,mobile,Chicago,False
+2429,US,residential,New York,False
+2430,NL,residential,Rotterdam,False
+2431,US,residential,New York,False
+2432,US,residential,Miami,False
+2433,DE,residential,Frankfurt,False
+2434,IT,residential,Rome,False
+2435,US,residential,Chicago,False
+2436,US,mobile,Miami,False
+2437,FR,datacenter,Lyon,True
+2438,CA,residential,Toronto,False
+2439,ES,residential,Barcelona,False
+2440,GB,residential,Birmingham,False
+2441,US,residential,Dallas,False
+2442,US,hosting,Miami,True
+2443,US,residential,Chicago,False
+2444,DE,residential,Frankfurt,False
+2445,US,residential,Seattle,False
+2446,GB,residential,Birmingham,False
+2447,US,mobile,New York,False
+2448,US,unknown,Los Angeles,True
+2449,US,residential,New York,False
+2450,US,residential,Dallas,False
+2451,CA,residential,Vancouver,False
+2452,CA,mobile,Vancouver,False
+2453,US,mobile,Miami,False
+2454,US,residential,Chicago,False
+2455,US,residential,Los Angeles,False
+2456,DE,residential,Berlin,False
+2457,DE,datacenter,Frankfurt,True
+2458,US,mobile,Miami,False
+2459,US,mobile,Dallas,False
+2460,CA,residential,Montreal,False
+2461,CA,hosting,Toronto,True
+2462,GB,residential,London,False
+2463,US,residential,New York,False
+2464,DE,datacenter,Berlin,True
+2465,US,datacenter,Seattle,True
+2466,US,residential,Chicago,False
+2467,US,residential,Dallas,False
+2468,FR,residential,Marseille,False
+2469,CA,datacenter,Vancouver,True
+2470,US,residential,Los Angeles,False
+2471,FR,residential,Marseille,False
+2472,GB,unknown,Birmingham,True
+2473,US,hosting,Los Angeles,True
+2474,IT,residential,Milan,False
+2475,US,residential,Miami,False
+2476,US,residential,Chicago,False
+2477,GB,mobile,London,False
+2478,DE,mobile,Munich,False
+2479,US,residential,Miami,False
+2480,DE,residential,Frankfurt,False
+2481,DE,residential,Munich,False
+2482,ES,residential,Valencia,False
+2483,US,hosting,Chicago,True
+2484,CA,residential,Montreal,False
+2485,US,mobile,Miami,False
+2486,US,datacenter,Miami,True
+2487,US,mobile,Dallas,False
+2488,US,residential,Seattle,False
+2489,US,residential,Miami,False
+2490,US,hosting,Chicago,True
+2491,US,residential,Dallas,False
+2492,US,unknown,New York,True
+2493,US,residential,Chicago,False
+2494,CA,residential,Vancouver,False
+2495,US,datacenter,Seattle,True
+2496,US,datacenter,New York,True
+2497,US,residential,Dallas,False
+2498,DE,residential,Frankfurt,False
+2499,CA,hosting,Vancouver,True
+2500,US,residential,Seattle,False
+2501,IT,residential,Rome,False
+2502,CA,residential,Montreal,False
+2503,US,mobile,Dallas,False
+2504,FR,hosting,Lyon,True
+2505,ES,residential,Valencia,False
+2506,CA,residential,Montreal,False
+2507,ES,residential,Valencia,False
+2508,US,mobile,Los Angeles,False
+2509,NL,mobile,Amsterdam,False
+2510,US,residential,Miami,False
+2511,CA,residential,Vancouver,False
+2512,US,residential,Los Angeles,False
+2513,US,residential,Miami,False
+2514,ES,residential,Valencia,False
+2515,US,unknown,Seattle,True
+2516,FR,residential,Marseille,False
+2517,US,datacenter,Dallas,True
+2518,GB,residential,London,False
+2519,US,unknown,Seattle,True
+2520,CA,residential,Toronto,False
+2521,DE,residential,Berlin,False
+2522,CA,residential,Montreal,False
+2523,US,mobile,Seattle,False
+2524,US,residential,New York,False
+2525,US,datacenter,Los Angeles,True
+2526,FR,mobile,Paris,False
+2527,CA,residential,Vancouver,False
+2528,US,residential,Chicago,False
+2529,US,residential,Dallas,False
+2530,US,residential,Los Angeles,False
+2531,CA,residential,Vancouver,False
+2532,US,residential,Seattle,False
+2533,US,hosting,Los Angeles,True
+2534,US,datacenter,Dallas,True
+2535,CA,mobile,Montreal,False
+2536,CA,residential,Montreal,False
+2537,US,residential,Dallas,False
+2538,US,residential,Seattle,False
+2539,US,mobile,Seattle,False
+2540,US,residential,New York,False
+2541,CA,residential,Montreal,False
+2542,US,datacenter,Los Angeles,True
+2543,US,residential,Miami,False
+2544,CA,residential,Toronto,False
+2545,FR,residential,Marseille,False
+2546,US,mobile,Chicago,False
+2547,US,hosting,Seattle,True
+2548,US,hosting,Dallas,True
+2549,US,datacenter,Miami,True
+2550,CA,hosting,Vancouver,True
+2551,GB,residential,Manchester,False
+2552,US,residential,Los Angeles,False
+2553,US,residential,Dallas,False
+2554,US,residential,Miami,False
+2555,US,residential,Chicago,False
+2556,DE,residential,Frankfurt,False
+2557,US,residential,Chicago,False
+2558,DE,residential,Frankfurt,False
+2559,US,mobile,Seattle,False
+2560,DE,residential,Frankfurt,False
+2561,CA,hosting,Montreal,True
+2562,US,datacenter,Seattle,True
+2563,US,datacenter,Chicago,True
+2564,GB,datacenter,Birmingham,True
+2565,US,mobile,Dallas,False
+2566,ES,residential,Madrid,False
+2567,US,mobile,Los Angeles,False
+2568,DE,mobile,Munich,False
+2569,US,residential,Miami,False
+2570,US,mobile,Chicago,False
+2571,US,residential,Los Angeles,False
+2572,US,residential,Chicago,False
+2573,GB,residential,Manchester,False
+2574,FR,mobile,Marseille,False
+2575,FR,hosting,Paris,True
+2576,US,datacenter,Seattle,True
+2577,DE,residential,Frankfurt,False
+2578,US,unknown,Dallas,True
+2579,US,residential,Chicago,False
+2580,US,residential,Dallas,False
+2581,US,unknown,Chicago,True
+2582,DE,datacenter,Frankfurt,True
+2583,GB,mobile,Birmingham,False
+2584,US,residential,Chicago,False
+2585,US,residential,Chicago,False
+2586,US,residential,New York,False
+2587,CA,mobile,Montreal,False
+2588,US,residential,Seattle,False
+2589,GB,residential,Birmingham,False
+2590,ES,residential,Barcelona,False
+2591,US,mobile,Dallas,False
+2592,GB,residential,Manchester,False
+2593,ES,hosting,Madrid,True
+2594,US,residential,Chicago,False
+2595,US,datacenter,New York,True
+2596,US,residential,Chicago,False
+2597,DE,mobile,Frankfurt,False
+2598,GB,residential,London,False
+2599,GB,mobile,Manchester,False
+2600,GB,residential,Manchester,False
+2601,ES,mobile,Valencia,False
+2602,DE,residential,Munich,False
+2603,FR,residential,Marseille,False
+2604,CA,residential,Vancouver,False
+2605,CA,datacenter,Toronto,True
+2606,NL,residential,Amsterdam,False
+2607,FR,residential,Marseille,False
+2608,DE,residential,Munich,False
+2609,GB,mobile,Birmingham,False
+2610,US,residential,Seattle,False
+2611,US,residential,Chicago,False
+2612,US,residential,Los Angeles,False
+2613,US,residential,New York,False
+2614,US,residential,Miami,False
+2615,GB,hosting,Birmingham,True
+2616,ES,residential,Valencia,False
+2617,US,residential,Los Angeles,False
+2618,US,unknown,Los Angeles,True
+2619,FR,hosting,Paris,True
+2620,CA,residential,Montreal,False
+2621,CA,residential,Montreal,False
+2622,CA,mobile,Toronto,False
+2623,US,residential,Seattle,False
+2624,US,mobile,Los Angeles,False
+2625,NL,unknown,Amsterdam,True
+2626,GB,residential,London,False
+2627,US,residential,Dallas,False
+2628,US,mobile,Chicago,False
+2629,CA,mobile,Montreal,False
+2630,US,datacenter,Dallas,True
+2631,US,residential,New York,False
+2632,US,datacenter,Seattle,True
+2633,US,datacenter,Los Angeles,True
+2634,CA,residential,Toronto,False
+2635,ES,residential,Valencia,False
+2636,US,residential,Los Angeles,False
+2637,US,residential,Dallas,False
+2638,US,unknown,Seattle,True
+2639,NL,residential,Rotterdam,False
+2640,US,residential,Dallas,False
+2641,US,residential,Seattle,False
+2642,ES,residential,Madrid,False
+2643,US,mobile,Chicago,False
+2644,US,residential,Chicago,False
+2645,ES,residential,Barcelona,False
+2646,US,datacenter,Seattle,True
+2647,US,residential,New York,False
+2648,CA,residential,Toronto,False
+2649,IT,mobile,Rome,False
+2650,NL,residential,Amsterdam,False
+2651,DE,residential,Berlin,False
+2652,US,residential,Dallas,False
+2653,ES,residential,Madrid,False
+2654,US,residential,New York,False
+2655,CA,residential,Vancouver,False
+2656,US,unknown,Dallas,True
+2657,GB,residential,London,False
+2658,US,residential,Seattle,False
+2659,DE,mobile,Munich,False
+2660,US,hosting,New York,True
+2661,US,residential,New York,False
+2662,GB,residential,Manchester,False
+2663,US,residential,Miami,False
+2664,GB,residential,Birmingham,False
+2665,FR,datacenter,Paris,True
+2666,US,residential,Chicago,False
+2667,US,residential,Chicago,False
+2668,NL,unknown,Rotterdam,True
+2669,DE,residential,Frankfurt,False
+2670,IT,hosting,Milan,True
+2671,FR,residential,Paris,False
+2672,US,residential,Miami,False
+2673,US,residential,Dallas,False
+2674,US,residential,Chicago,False
+2675,US,residential,Los Angeles,False
+2676,US,unknown,New York,True
+2677,ES,residential,Barcelona,False
+2678,US,residential,Los Angeles,False
+2679,US,residential,Seattle,False
+2680,DE,unknown,Munich,True
+2681,US,residential,Seattle,False
+2682,US,datacenter,Chicago,True
+2683,US,residential,Seattle,False
+2684,GB,datacenter,London,True
+2685,DE,residential,Berlin,False
+2686,US,residential,Seattle,False
+2687,CA,residential,Vancouver,False
+2688,US,residential,Chicago,False
+2689,US,residential,Miami,False
+2690,US,hosting,Seattle,True
+2691,US,mobile,Los Angeles,False
+2692,US,hosting,Los Angeles,True
+2693,CA,residential,Montreal,False
+2694,US,residential,Seattle,False
+2695,US,residential,Dallas,False
+2696,NL,mobile,Rotterdam,False
+2697,US,datacenter,Miami,True
+2698,DE,mobile,Munich,False
+2699,GB,residential,London,False
+2700,US,residential,Dallas,False
+2701,US,mobile,Seattle,False
+2702,US,mobile,New York,False
+2703,CA,residential,Toronto,False
+2704,US,residential,Los Angeles,False
+2705,US,residential,Dallas,False
+2706,DE,residential,Munich,False
+2707,US,residential,Los Angeles,False
+2708,IT,mobile,Rome,False
+2709,GB,residential,Manchester,False
+2710,US,mobile,Dallas,False
+2711,US,residential,Los Angeles,False
+2712,DE,mobile,Munich,False
+2713,US,residential,Chicago,False
+2714,GB,datacenter,Manchester,True
+2715,US,residential,Chicago,False
+2716,NL,residential,Amsterdam,False
+2717,GB,datacenter,Manchester,True
+2718,US,mobile,Seattle,False
+2719,FR,residential,Lyon,False
+2720,US,residential,Seattle,False
+2721,US,residential,Los Angeles,False
+2722,GB,datacenter,London,True
+2723,NL,residential,Amsterdam,False
+2724,US,residential,Dallas,False
+2725,FR,mobile,Lyon,False
+2726,US,mobile,Los Angeles,False
+2727,US,datacenter,Dallas,True
+2728,US,residential,Seattle,False
+2729,GB,residential,Birmingham,False
+2730,US,residential,Seattle,False
+2731,US,mobile,Chicago,False
+2732,IT,residential,Rome,False
+2733,US,residential,Seattle,False
+2734,US,residential,Chicago,False
+2735,CA,mobile,Vancouver,False
+2736,US,mobile,Miami,False
+2737,US,residential,Los Angeles,False
+2738,CA,residential,Toronto,False
+2739,CA,mobile,Toronto,False
+2740,FR,mobile,Lyon,False
+2741,US,residential,Los Angeles,False
+2742,ES,residential,Barcelona,False
+2743,GB,residential,Birmingham,False
+2744,CA,residential,Montreal,False
+2745,US,hosting,Chicago,True
+2746,CA,mobile,Vancouver,False
+2747,CA,hosting,Montreal,True
+2748,DE,datacenter,Frankfurt,True
+2749,GB,residential,Manchester,False
+2750,US,residential,Miami,False
+2751,CA,residential,Montreal,False
+2752,DE,mobile,Berlin,False
+2753,US,residential,Los Angeles,False
+2754,US,residential,Seattle,False
+2755,FR,residential,Marseille,False
+2756,NL,mobile,Amsterdam,False
+2757,US,residential,Miami,False
+2758,IT,residential,Milan,False
+2759,US,datacenter,Miami,True
+2760,US,mobile,Seattle,False
+2761,CA,residential,Vancouver,False
+2762,FR,residential,Paris,False
+2763,CA,mobile,Montreal,False
+2764,US,residential,New York,False
+2765,US,mobile,New York,False
+2766,GB,residential,Birmingham,False
+2767,FR,datacenter,Marseille,True
+2768,US,datacenter,Los Angeles,True
+2769,US,mobile,Miami,False
+2770,NL,residential,Amsterdam,False
+2771,US,residential,Los Angeles,False
+2772,US,residential,Chicago,False
+2773,ES,residential,Valencia,False
+2774,US,unknown,Dallas,True
+2775,US,residential,New York,False
+2776,US,datacenter,Seattle,True
+2777,US,unknown,Los Angeles,True
+2778,DE,unknown,Frankfurt,True
+2779,GB,datacenter,Birmingham,True
+2780,US,residential,Dallas,False
+2781,GB,residential,London,False
+2782,US,mobile,Miami,False
+2783,GB,mobile,Manchester,False
+2784,US,residential,New York,False
+2785,US,mobile,Dallas,False
+2786,FR,residential,Paris,False
+2787,US,mobile,Miami,False
+2788,US,hosting,Dallas,True
+2789,US,residential,Dallas,False
+2790,US,mobile,Miami,False
+2791,US,mobile,New York,False
+2792,US,residential,Miami,False
+2793,ES,residential,Barcelona,False
+2794,DE,mobile,Frankfurt,False
+2795,US,residential,Chicago,False
+2796,US,hosting,Seattle,True
+2797,US,hosting,New York,True
+2798,US,residential,Dallas,False
+2799,US,residential,Chicago,False
+2800,ES,mobile,Madrid,False
+2801,US,mobile,Seattle,False
+2802,US,residential,Los Angeles,False
+2803,US,residential,Miami,False
+2804,GB,mobile,London,False
+2805,DE,datacenter,Berlin,True
+2806,NL,residential,Rotterdam,False
+2807,US,mobile,Chicago,False
+2808,US,datacenter,Seattle,True
+2809,US,residential,New York,False
+2810,US,residential,Miami,False
+2811,DE,datacenter,Berlin,True
+2812,US,residential,New York,False
+2813,DE,residential,Munich,False
+2814,US,mobile,New York,False
+2815,GB,residential,Manchester,False
+2816,DE,mobile,Munich,False
+2817,FR,residential,Paris,False
+2818,US,residential,Los Angeles,False
+2819,US,residential,Seattle,False
+2820,DE,unknown,Frankfurt,True
+2821,US,residential,Seattle,False
+2822,US,mobile,Dallas,False
+2823,FR,residential,Lyon,False
+2824,US,unknown,Dallas,True
+2825,CA,residential,Vancouver,False
+2826,ES,residential,Barcelona,False
+2827,US,residential,Dallas,False
+2828,CA,datacenter,Toronto,True
+2829,CA,mobile,Montreal,False
+2830,FR,unknown,Marseille,True
+2831,US,residential,Miami,False
+2832,US,mobile,Los Angeles,False
+2833,US,residential,Seattle,False
+2834,US,mobile,Chicago,False
+2835,US,residential,New York,False
+2836,US,mobile,Los Angeles,False
+2837,US,hosting,Miami,True
+2838,FR,residential,Lyon,False
+2839,US,hosting,Miami,True
+2840,US,datacenter,Los Angeles,True
+2841,US,datacenter,Seattle,True
+2842,US,mobile,Los Angeles,False
+2843,NL,residential,Amsterdam,False
+2844,IT,residential,Rome,False
+2845,ES,datacenter,Barcelona,True
+2846,US,residential,Dallas,False
+2847,DE,residential,Frankfurt,False
+2848,FR,residential,Marseille,False
+2849,US,mobile,Miami,False
+2850,CA,mobile,Vancouver,False
+2851,NL,mobile,Rotterdam,False
+2852,US,mobile,Los Angeles,False
+2853,GB,datacenter,London,True
+2854,GB,mobile,Manchester,False
+2855,US,datacenter,Chicago,True
+2856,US,residential,Los Angeles,False
+2857,US,residential,Chicago,False
+2858,US,mobile,Los Angeles,False
+2859,US,residential,Seattle,False
+2860,DE,datacenter,Berlin,True
+2861,GB,mobile,London,False
+2862,IT,mobile,Milan,False
+2863,US,residential,Miami,False
+2864,US,mobile,New York,False
+2865,US,residential,Los Angeles,False
+2866,US,residential,Los Angeles,False
+2867,US,datacenter,New York,True
+2868,US,residential,New York,False
+2869,CA,residential,Montreal,False
+2870,US,residential,New York,False
+2871,DE,residential,Munich,False
+2872,NL,residential,Amsterdam,False
+2873,US,residential,Los Angeles,False
+2874,DE,residential,Frankfurt,False
+2875,US,mobile,New York,False
+2876,GB,hosting,Manchester,True
+2877,GB,residential,Manchester,False
+2878,US,residential,Los Angeles,False
+2879,DE,residential,Frankfurt,False
+2880,US,residential,Los Angeles,False
+2881,IT,residential,Rome,False
+2882,US,residential,Los Angeles,False
+2883,US,residential,Miami,False
+2884,US,residential,Chicago,False
+2885,DE,residential,Berlin,False
+2886,CA,residential,Montreal,False
+2887,NL,residential,Rotterdam,False
+2888,CA,hosting,Montreal,True
+2889,US,residential,Miami,False
+2890,FR,residential,Marseille,False
+2891,US,residential,Chicago,False
+2892,US,residential,Los Angeles,False
+2893,US,datacenter,Chicago,True
+2894,US,unknown,Los Angeles,True
+2895,US,residential,Seattle,False
+2896,US,residential,Miami,False
+2897,US,hosting,Los Angeles,True
+2898,CA,residential,Vancouver,False
+2899,US,residential,Chicago,False
+2900,CA,residential,Vancouver,False
+2901,US,residential,New York,False
+2902,NL,residential,Amsterdam,False
+2903,US,residential,Seattle,False
+2904,ES,mobile,Valencia,False
+2905,US,mobile,Dallas,False
+2906,GB,unknown,Birmingham,True
+2907,US,residential,Dallas,False
+2908,US,datacenter,New York,True
+2909,NL,residential,Rotterdam,False
+2910,US,residential,Seattle,False
+2911,US,residential,Seattle,False
+2912,IT,residential,Milan,False
+2913,US,datacenter,Miami,True
+2914,US,residential,Chicago,False
+2915,CA,datacenter,Montreal,True
+2916,CA,mobile,Vancouver,False
+2917,DE,residential,Munich,False
+2918,NL,residential,Amsterdam,False
+2919,US,residential,Chicago,False
+2920,GB,mobile,Manchester,False
+2921,US,residential,Los Angeles,False
+2922,DE,residential,Frankfurt,False
+2923,US,residential,Dallas,False
+2924,US,residential,Los Angeles,False
+2925,US,mobile,Los Angeles,False
+2926,CA,residential,Vancouver,False
+2927,US,datacenter,Seattle,True
+2928,NL,residential,Amsterdam,False
+2929,CA,mobile,Vancouver,False
+2930,US,residential,New York,False
+2931,IT,residential,Milan,False
+2932,US,residential,Dallas,False
+2933,GB,mobile,Birmingham,False
+2934,US,residential,Miami,False
+2935,GB,residential,London,False
+2936,US,residential,Dallas,False
+2937,DE,residential,Berlin,False
+2938,FR,hosting,Lyon,True
+2939,US,residential,Los Angeles,False
+2940,FR,unknown,Lyon,True
+2941,US,residential,Seattle,False
+2942,CA,datacenter,Toronto,True
+2943,US,residential,Dallas,False
+2944,US,residential,Chicago,False
+2945,ES,residential,Madrid,False
+2946,NL,residential,Amsterdam,False
+2947,US,hosting,New York,True
+2948,US,residential,Chicago,False
+2949,US,mobile,Dallas,False
+2950,US,residential,Seattle,False
+2951,US,mobile,Miami,False
+2952,US,residential,Miami,False
+2953,CA,residential,Toronto,False
+2954,GB,residential,London,False
+2955,CA,residential,Toronto,False
+2956,US,residential,Miami,False
+2957,DE,residential,Frankfurt,False
+2958,US,residential,Seattle,False
+2959,US,residential,Miami,False
+2960,US,hosting,Los Angeles,True
+2961,CA,hosting,Vancouver,True
+2962,US,residential,Los Angeles,False
+2963,US,residential,Chicago,False
+2964,US,unknown,Chicago,True
+2965,US,residential,New York,False
+2966,ES,unknown,Madrid,True
+2967,US,residential,Los Angeles,False
+2968,GB,hosting,Birmingham,True
+2969,NL,residential,Amsterdam,False
+2970,US,mobile,Seattle,False
+2971,NL,residential,Rotterdam,False
+2972,US,residential,Los Angeles,False
+2973,FR,mobile,Marseille,False
+2974,US,residential,Miami,False
+2975,US,residential,Seattle,False
+2976,US,datacenter,Los Angeles,True
+2977,GB,residential,Manchester,False
+2978,US,residential,Los Angeles,False
+2979,DE,residential,Frankfurt,False
+2980,US,residential,Chicago,False
+2981,US,residential,Chicago,False
+2982,US,residential,Dallas,False
+2983,GB,mobile,Manchester,False
+2984,ES,mobile,Valencia,False
+2985,ES,residential,Valencia,False
+2986,US,residential,Chicago,False
+2987,US,residential,Chicago,False
+2988,GB,residential,Manchester,False
+2989,CA,residential,Vancouver,False
+2990,US,hosting,Miami,True
+2991,FR,hosting,Lyon,True
+2992,US,residential,Dallas,False
+2993,CA,residential,Toronto,False
+2994,US,residential,Seattle,False
+2995,US,residential,Dallas,False
+2996,US,residential,Chicago,False
+2997,IT,residential,Rome,False
+2998,US,residential,Chicago,False
+2999,IT,residential,Milan,False
+3000,US,residential,Dallas,False
+3001,DE,hosting,Berlin,True
+3002,GB,mobile,Birmingham,False
+3003,FR,datacenter,Paris,True
+3004,GB,hosting,Birmingham,True
+3005,GB,datacenter,London,True
+3006,GB,hosting,London,True
+3007,IT,mobile,Milan,False
+3008,US,residential,Miami,False
+3009,US,residential,Miami,False
+3010,GB,residential,Birmingham,False
+3011,US,residential,Seattle,False
+3012,GB,residential,Manchester,False
+3013,US,datacenter,Chicago,True
+3014,US,residential,Los Angeles,False
+3015,DE,mobile,Berlin,False
+3016,US,hosting,Chicago,True
+3017,US,residential,Los Angeles,False
+3018,US,residential,Dallas,False
+3019,US,hosting,Miami,True
+3020,ES,residential,Madrid,False
+3021,CA,residential,Vancouver,False
+3022,FR,residential,Marseille,False
+3023,GB,residential,Birmingham,False
+3024,IT,datacenter,Milan,True
+3025,US,mobile,Chicago,False
+3026,US,residential,Dallas,False
+3027,US,residential,Seattle,False
+3028,CA,residential,Montreal,False
+3029,US,residential,Seattle,False
+3030,US,residential,Dallas,False
+3031,US,mobile,Dallas,False
+3032,US,residential,Los Angeles,False
+3033,US,mobile,Seattle,False
+3034,NL,datacenter,Rotterdam,True
+3035,US,hosting,Los Angeles,True
+3036,US,mobile,Los Angeles,False
+3037,US,residential,Seattle,False
+3038,US,mobile,Miami,False
+3039,GB,residential,Manchester,False
+3040,US,residential,Los Angeles,False
+3041,US,datacenter,Miami,True
+3042,GB,hosting,Birmingham,True
+3043,US,residential,New York,False
+3044,US,residential,Miami,False
+3045,US,mobile,New York,False
+3046,US,hosting,New York,True
+3047,US,residential,Seattle,False
+3048,US,datacenter,New York,True
+3049,US,hosting,New York,True
+3050,US,residential,Dallas,False
+3051,US,mobile,Los Angeles,False
+3052,US,mobile,Seattle,False
+3053,US,mobile,Los Angeles,False
+3054,US,residential,New York,False
+3055,DE,mobile,Frankfurt,False
+3056,US,residential,Los Angeles,False
+3057,CA,mobile,Toronto,False
+3058,US,residential,Los Angeles,False
+3059,US,residential,Miami,False
+3060,CA,mobile,Vancouver,False
+3061,US,residential,Chicago,False
+3062,US,residential,New York,False
+3063,DE,datacenter,Frankfurt,True
+3064,FR,residential,Marseille,False
+3065,US,residential,Seattle,False
+3066,ES,mobile,Valencia,False
+3067,GB,mobile,Manchester,False
+3068,US,residential,Seattle,False
+3069,CA,residential,Vancouver,False
+3070,GB,residential,London,False
+3071,US,residential,New York,False
+3072,FR,residential,Marseille,False
+3073,US,residential,Miami,False
+3074,US,residential,Dallas,False
+3075,CA,unknown,Toronto,True
+3076,GB,mobile,London,False
+3077,DE,residential,Frankfurt,False
+3078,US,mobile,Seattle,False
+3079,GB,residential,Manchester,False
+3080,US,residential,Miami,False
+3081,DE,hosting,Munich,True
+3082,GB,mobile,London,False
+3083,CA,residential,Montreal,False
+3084,US,hosting,Seattle,True
+3085,GB,mobile,Birmingham,False
+3086,US,residential,Dallas,False
+3087,FR,residential,Paris,False
+3088,US,residential,New York,False
+3089,US,hosting,New York,True
+3090,US,residential,Miami,False
+3091,DE,residential,Berlin,False
+3092,US,datacenter,Los Angeles,True
+3093,US,residential,Los Angeles,False
+3094,GB,residential,Birmingham,False
+3095,US,datacenter,Miami,True
+3096,US,residential,Chicago,False
+3097,CA,residential,Vancouver,False
+3098,US,residential,Chicago,False
+3099,DE,mobile,Munich,False
+3100,US,datacenter,New York,True
+3101,US,mobile,Chicago,False
+3102,US,mobile,Dallas,False
+3103,US,residential,Dallas,False
+3104,CA,datacenter,Montreal,True
+3105,GB,residential,London,False
+3106,US,hosting,Seattle,True
+3107,US,residential,Los Angeles,False
+3108,FR,mobile,Lyon,False
+3109,CA,hosting,Montreal,True
+3110,GB,residential,London,False
+3111,US,hosting,Seattle,True
+3112,GB,residential,Birmingham,False
+3113,US,residential,New York,False
+3114,US,datacenter,New York,True
+3115,ES,residential,Barcelona,False
+3116,US,mobile,Dallas,False
+3117,US,residential,Dallas,False
+3118,US,residential,Miami,False
+3119,US,mobile,Dallas,False
+3120,US,residential,New York,False
+3121,US,residential,Seattle,False
+3122,DE,hosting,Berlin,True
+3123,DE,datacenter,Frankfurt,True
+3124,DE,datacenter,Berlin,True
+3125,US,residential,New York,False
+3126,US,mobile,Dallas,False
+3127,GB,unknown,Manchester,True
+3128,US,residential,Seattle,False
+3129,FR,datacenter,Lyon,True
+3130,US,residential,Miami,False
+3131,FR,residential,Paris,False
+3132,DE,residential,Frankfurt,False
+3133,US,residential,New York,False
+3134,US,residential,Los Angeles,False
+3135,ES,residential,Madrid,False
+3136,US,residential,Seattle,False
+3137,US,residential,Miami,False
+3138,ES,residential,Barcelona,False
+3139,ES,residential,Barcelona,False
+3140,US,hosting,New York,True
+3141,US,residential,New York,False
+3142,US,datacenter,Seattle,True
+3143,US,residential,Chicago,False
+3144,CA,residential,Montreal,False
+3145,US,residential,Miami,False
+3146,US,hosting,Seattle,True
+3147,US,datacenter,New York,True
+3148,US,residential,Los Angeles,False
+3149,FR,residential,Lyon,False
+3150,CA,mobile,Toronto,False
+3151,FR,residential,Paris,False
+3152,FR,hosting,Marseille,True
+3153,US,datacenter,Los Angeles,True
+3154,US,datacenter,Seattle,True
+3155,IT,residential,Milan,False
+3156,DE,residential,Berlin,False
+3157,DE,hosting,Munich,True
+3158,CA,residential,Toronto,False
+3159,US,residential,Miami,False
+3160,ES,mobile,Madrid,False
+3161,DE,residential,Frankfurt,False
+3162,US,datacenter,Dallas,True
+3163,US,hosting,Seattle,True
+3164,US,residential,Miami,False
+3165,CA,residential,Vancouver,False
+3166,US,residential,Dallas,False
+3167,US,residential,Seattle,False
+3168,US,residential,Los Angeles,False
+3169,US,residential,Seattle,False
+3170,DE,residential,Frankfurt,False
+3171,US,residential,New York,False
+3172,ES,mobile,Valencia,False
+3173,US,unknown,Seattle,True
+3174,DE,residential,Munich,False
+3175,FR,mobile,Paris,False
+3176,DE,residential,Berlin,False
+3177,FR,residential,Lyon,False
+3178,US,mobile,Los Angeles,False
+3179,IT,residential,Rome,False
+3180,US,residential,Chicago,False
+3181,NL,residential,Rotterdam,False
+3182,US,residential,Chicago,False
+3183,US,residential,New York,False
+3184,DE,residential,Frankfurt,False
+3185,DE,residential,Munich,False
+3186,US,residential,Dallas,False
+3187,FR,residential,Lyon,False
+3188,US,residential,Los Angeles,False
+3189,US,mobile,Chicago,False
+3190,DE,residential,Frankfurt,False
+3191,US,unknown,Dallas,True
+3192,US,residential,Dallas,False
+3193,NL,residential,Amsterdam,False
+3194,CA,residential,Montreal,False
+3195,US,mobile,Miami,False
+3196,US,mobile,Seattle,False
+3197,GB,hosting,Manchester,True
+3198,FR,residential,Paris,False
+3199,GB,residential,Birmingham,False
+3200,GB,hosting,Manchester,True
+3201,US,datacenter,Los Angeles,True
+3202,US,residential,Seattle,False
+3203,CA,hosting,Toronto,True
+3204,CA,mobile,Toronto,False
+3205,US,residential,Chicago,False
+3206,IT,residential,Rome,False
+3207,US,residential,Dallas,False
+3208,US,mobile,Seattle,False
+3209,US,residential,Seattle,False
+3210,DE,residential,Berlin,False
+3211,US,residential,Seattle,False
+3212,IT,datacenter,Milan,True
+3213,IT,residential,Milan,False
+3214,US,mobile,Chicago,False
+3215,US,mobile,New York,False
+3216,US,datacenter,New York,True
+3217,US,mobile,New York,False
+3218,US,mobile,Chicago,False
+3219,FR,residential,Lyon,False
+3220,US,residential,Chicago,False
+3221,IT,residential,Milan,False
+3222,NL,residential,Amsterdam,False
+3223,CA,residential,Toronto,False
+3224,US,residential,New York,False
+3225,CA,mobile,Toronto,False
+3226,US,residential,Dallas,False
+3227,GB,residential,Manchester,False
+3228,US,datacenter,Miami,True
+3229,US,mobile,Miami,False
+3230,US,residential,Miami,False
+3231,US,residential,Dallas,False
+3232,GB,residential,London,False
+3233,CA,residential,Toronto,False
+3234,US,mobile,New York,False
+3235,US,residential,Chicago,False
+3236,FR,mobile,Marseille,False
+3237,GB,residential,London,False
+3238,GB,residential,Birmingham,False
+3239,CA,residential,Montreal,False
+3240,US,residential,Chicago,False
+3241,US,residential,Dallas,False
+3242,US,datacenter,New York,True
+3243,NL,residential,Rotterdam,False
+3244,US,mobile,Dallas,False
+3245,FR,hosting,Lyon,True
+3246,US,residential,New York,False
+3247,GB,residential,Birmingham,False
+3248,US,datacenter,Miami,True
+3249,US,residential,Los Angeles,False
+3250,US,residential,Miami,False
+3251,GB,hosting,Birmingham,True
+3252,US,residential,Los Angeles,False
+3253,US,residential,Seattle,False
+3254,US,mobile,Dallas,False
+3255,US,residential,Los Angeles,False
+3256,US,hosting,Los Angeles,True
+3257,CA,hosting,Vancouver,True
+3258,US,residential,Chicago,False
+3259,US,residential,Chicago,False
+3260,US,residential,Dallas,False
+3261,US,residential,Los Angeles,False
+3262,CA,residential,Toronto,False
+3263,US,residential,Los Angeles,False
+3264,IT,residential,Milan,False
+3265,GB,residential,Manchester,False
+3266,US,mobile,Dallas,False
+3267,ES,unknown,Barcelona,True
+3268,FR,residential,Lyon,False
+3269,US,residential,New York,False
+3270,US,residential,Chicago,False
+3271,US,hosting,Chicago,True
+3272,US,residential,Los Angeles,False
+3273,DE,hosting,Frankfurt,True
+3274,US,hosting,Seattle,True
+3275,FR,residential,Lyon,False
+3276,US,residential,Miami,False
+3277,DE,residential,Frankfurt,False
+3278,US,residential,Los Angeles,False
+3279,CA,residential,Vancouver,False
+3280,CA,residential,Toronto,False
+3281,DE,mobile,Berlin,False
+3282,DE,residential,Munich,False
+3283,US,residential,New York,False
+3284,US,residential,Dallas,False
+3285,US,residential,Chicago,False
+3286,GB,residential,Birmingham,False
+3287,US,residential,Dallas,False
+3288,US,residential,Chicago,False
+3289,DE,datacenter,Munich,True
+3290,US,mobile,Chicago,False
+3291,US,residential,Dallas,False
+3292,GB,residential,Birmingham,False
+3293,IT,residential,Rome,False
+3294,US,residential,Chicago,False
+3295,FR,residential,Lyon,False
+3296,US,residential,Miami,False
+3297,US,residential,Seattle,False
+3298,US,residential,Los Angeles,False
+3299,GB,mobile,Manchester,False
+3300,ES,residential,Barcelona,False
+3301,US,hosting,Los Angeles,True
+3302,GB,residential,Manchester,False
+3303,US,residential,Chicago,False
+3304,ES,datacenter,Barcelona,True
+3305,US,residential,Seattle,False
+3306,GB,residential,Birmingham,False
+3307,US,residential,Seattle,False
+3308,NL,residential,Rotterdam,False
+3309,US,mobile,Miami,False
+3310,US,residential,Los Angeles,False
+3311,GB,hosting,Manchester,True
+3312,FR,residential,Lyon,False
+3313,IT,mobile,Milan,False
+3314,US,mobile,Dallas,False
+3315,US,residential,Chicago,False
+3316,ES,hosting,Madrid,True
+3317,US,residential,Miami,False
+3318,GB,residential,London,False
+3319,US,residential,Miami,False
+3320,GB,unknown,Birmingham,True
+3321,US,residential,Los Angeles,False
+3322,CA,unknown,Montreal,True
+3323,GB,residential,Birmingham,False
+3324,CA,datacenter,Toronto,True
+3325,GB,residential,Birmingham,False
+3326,CA,residential,Vancouver,False
+3327,GB,datacenter,Birmingham,True
+3328,DE,residential,Berlin,False
+3329,DE,mobile,Munich,False
+3330,FR,datacenter,Lyon,True
+3331,US,datacenter,Seattle,True
+3332,GB,mobile,London,False
+3333,NL,residential,Rotterdam,False
+3334,US,residential,Seattle,False
+3335,DE,mobile,Munich,False
+3336,US,hosting,Los Angeles,True
+3337,US,residential,Seattle,False
+3338,US,residential,Chicago,False
+3339,DE,residential,Berlin,False
+3340,US,residential,Chicago,False
+3341,US,residential,Seattle,False
+3342,US,residential,Los Angeles,False
+3343,US,mobile,Seattle,False
+3344,CA,residential,Vancouver,False
+3345,US,residential,Dallas,False
+3346,NL,hosting,Amsterdam,True
+3347,US,residential,Dallas,False
+3348,US,residential,Miami,False
+3349,US,residential,Dallas,False
+3350,NL,mobile,Rotterdam,False
+3351,US,residential,Miami,False
+3352,CA,residential,Montreal,False
+3353,DE,mobile,Frankfurt,False
+3354,US,residential,Dallas,False
+3355,US,datacenter,Miami,True
+3356,US,residential,New York,False
+3357,CA,hosting,Vancouver,True
+3358,US,residential,Seattle,False
+3359,US,residential,Miami,False
+3360,CA,mobile,Montreal,False
+3361,IT,residential,Rome,False
+3362,CA,residential,Toronto,False
+3363,US,mobile,Los Angeles,False
+3364,US,residential,Seattle,False
+3365,US,residential,Seattle,False
+3366,US,residential,Chicago,False
+3367,US,hosting,Los Angeles,True
+3368,DE,residential,Frankfurt,False
+3369,DE,residential,Frankfurt,False
+3370,FR,residential,Paris,False
+3371,US,residential,Miami,False
+3372,US,residential,Seattle,False
+3373,US,residential,Seattle,False
+3374,FR,residential,Marseille,False
+3375,GB,residential,Manchester,False
+3376,US,residential,Chicago,False
+3377,US,residential,Dallas,False
+3378,US,mobile,New York,False
+3379,NL,mobile,Amsterdam,False
+3380,US,residential,New York,False
+3381,US,residential,Chicago,False
+3382,US,datacenter,Los Angeles,True
+3383,US,datacenter,Miami,True
+3384,IT,mobile,Rome,False
+3385,US,residential,Dallas,False
+3386,US,residential,Chicago,False
+3387,US,residential,Dallas,False
+3388,US,mobile,Dallas,False
+3389,GB,residential,Birmingham,False
+3390,US,residential,Miami,False
+3391,CA,datacenter,Montreal,True
+3392,GB,hosting,Birmingham,True
+3393,US,datacenter,Los Angeles,True
+3394,CA,residential,Vancouver,False
+3395,US,hosting,New York,True
+3396,US,mobile,Dallas,False
+3397,US,mobile,New York,False
+3398,US,residential,Chicago,False
+3399,US,hosting,Dallas,True
+3400,US,residential,New York,False
+3401,CA,residential,Toronto,False
+3402,US,residential,Seattle,False
+3403,GB,mobile,London,False
+3404,DE,mobile,Munich,False
+3405,US,hosting,Chicago,True
+3406,US,residential,Chicago,False
+3407,US,residential,Dallas,False
+3408,US,mobile,Los Angeles,False
+3409,CA,residential,Montreal,False
+3410,US,residential,Dallas,False
+3411,US,residential,Chicago,False
+3412,GB,residential,Manchester,False
+3413,GB,datacenter,London,True
+3414,US,residential,Dallas,False
+3415,US,residential,Seattle,False
+3416,US,residential,Seattle,False
+3417,US,mobile,Dallas,False
+3418,US,residential,Chicago,False
+3419,GB,datacenter,London,True
+3420,CA,unknown,Vancouver,True
+3421,GB,unknown,London,True
+3422,CA,residential,Montreal,False
+3423,US,residential,New York,False
+3424,US,datacenter,New York,True
+3425,US,mobile,Chicago,False
+3426,ES,hosting,Valencia,True
+3427,CA,residential,Toronto,False
+3428,US,residential,Seattle,False
+3429,US,residential,Los Angeles,False
+3430,GB,residential,Birmingham,False
+3431,GB,mobile,London,False
+3432,GB,residential,Birmingham,False
+3433,US,mobile,Los Angeles,False
+3434,US,residential,Miami,False
+3435,US,datacenter,Los Angeles,True
+3436,FR,hosting,Lyon,True
+3437,IT,mobile,Milan,False
+3438,US,residential,Dallas,False
+3439,CA,residential,Toronto,False
+3440,US,mobile,Dallas,False
+3441,US,hosting,Seattle,True
+3442,US,residential,Los Angeles,False
+3443,GB,datacenter,London,True
+3444,US,residential,Seattle,False
+3445,DE,mobile,Frankfurt,False
+3446,US,residential,Dallas,False
+3447,FR,residential,Lyon,False
+3448,FR,mobile,Paris,False
+3449,FR,residential,Marseille,False
+3450,US,hosting,Miami,True
+3451,DE,datacenter,Berlin,True
+3452,GB,mobile,Manchester,False
+3453,US,mobile,Miami,False
+3454,US,residential,Dallas,False
+3455,NL,datacenter,Rotterdam,True
+3456,DE,hosting,Berlin,True
+3457,US,datacenter,Seattle,True
+3458,US,residential,Los Angeles,False
+3459,US,datacenter,Los Angeles,True
+3460,US,residential,Chicago,False
+3461,ES,mobile,Valencia,False
+3462,US,unknown,New York,True
+3463,US,residential,Miami,False
+3464,US,residential,New York,False
+3465,ES,residential,Valencia,False
+3466,NL,residential,Amsterdam,False
+3467,US,residential,Chicago,False
+3468,CA,residential,Vancouver,False
+3469,NL,hosting,Amsterdam,True
+3470,US,datacenter,Dallas,True
+3471,US,residential,New York,False
+3472,US,residential,Chicago,False
+3473,US,datacenter,Seattle,True
+3474,US,residential,Dallas,False
+3475,GB,hosting,Birmingham,True
+3476,NL,hosting,Rotterdam,True
+3477,CA,residential,Montreal,False
+3478,US,datacenter,Dallas,True
+3479,US,residential,Miami,False
+3480,US,residential,Dallas,False
+3481,US,mobile,Miami,False
+3482,US,datacenter,New York,True
+3483,US,mobile,Chicago,False
+3484,US,datacenter,Chicago,True
+3485,US,hosting,Dallas,True
+3486,US,datacenter,Miami,True
+3487,CA,residential,Toronto,False
+3488,CA,datacenter,Montreal,True
+3489,CA,datacenter,Montreal,True
+3490,US,hosting,Chicago,True
+3491,US,mobile,Miami,False
+3492,US,datacenter,Miami,True
+3493,US,residential,New York,False
+3494,US,unknown,Seattle,True
+3495,US,residential,Los Angeles,False
+3496,GB,datacenter,Manchester,True
+3497,GB,hosting,London,True
+3498,US,residential,Los Angeles,False
+3499,US,hosting,Chicago,True
+3500,US,datacenter,New York,True
+3501,US,hosting,Los Angeles,True
+3502,US,residential,Chicago,False
+3503,US,mobile,Seattle,False
+3504,CA,residential,Toronto,False
+3505,ES,residential,Valencia,False
+3506,US,mobile,Dallas,False
+3507,US,residential,Dallas,False
+3508,CA,hosting,Montreal,True
+3509,US,mobile,Los Angeles,False
+3510,ES,residential,Valencia,False
+3511,US,residential,Dallas,False
+3512,DE,residential,Munich,False
+3513,US,residential,Los Angeles,False
+3514,GB,mobile,Manchester,False
+3515,US,hosting,Seattle,True
+3516,US,residential,Miami,False
+3517,NL,mobile,Amsterdam,False
+3518,GB,residential,Birmingham,False
+3519,ES,residential,Madrid,False
+3520,US,residential,Dallas,False
+3521,CA,mobile,Vancouver,False
+3522,US,residential,Los Angeles,False
+3523,US,residential,Los Angeles,False
+3524,CA,residential,Vancouver,False
+3525,US,residential,Dallas,False
+3526,US,unknown,Miami,True
+3527,US,residential,New York,False
+3528,US,datacenter,Chicago,True
+3529,US,residential,New York,False
+3530,GB,residential,Manchester,False
+3531,US,mobile,Los Angeles,False
+3532,CA,residential,Toronto,False
+3533,US,hosting,Dallas,True
+3534,US,datacenter,Miami,True
+3535,CA,mobile,Montreal,False
+3536,CA,datacenter,Montreal,True
+3537,US,datacenter,Dallas,True
+3538,GB,datacenter,Manchester,True
+3539,GB,residential,Birmingham,False
+3540,NL,residential,Rotterdam,False
+3541,CA,datacenter,Vancouver,True
+3542,GB,residential,Birmingham,False
+3543,DE,residential,Munich,False
+3544,US,residential,Dallas,False
+3545,GB,mobile,London,False
+3546,US,residential,New York,False
+3547,FR,residential,Marseille,False
+3548,US,mobile,New York,False
+3549,CA,datacenter,Toronto,True
+3550,US,residential,Chicago,False
+3551,GB,datacenter,London,True
+3552,US,residential,Chicago,False
+3553,GB,unknown,London,True
+3554,US,residential,Miami,False
+3555,US,residential,Chicago,False
+3556,US,hosting,Los Angeles,True
+3557,US,residential,Dallas,False
+3558,US,residential,Miami,False
+3559,US,residential,Seattle,False
+3560,US,residential,Dallas,False
+3561,ES,datacenter,Valencia,True
+3562,US,datacenter,Miami,True
+3563,GB,residential,London,False
+3564,US,unknown,Miami,True
+3565,DE,datacenter,Berlin,True
+3566,GB,mobile,Manchester,False
+3567,DE,residential,Frankfurt,False
+3568,US,residential,Chicago,False
+3569,FR,residential,Marseille,False
+3570,US,residential,New York,False
+3571,CA,mobile,Montreal,False
+3572,CA,residential,Vancouver,False
+3573,NL,residential,Amsterdam,False
+3574,US,residential,Dallas,False
+3575,US,residential,New York,False
+3576,US,mobile,Seattle,False
+3577,ES,hosting,Valencia,True
+3578,US,residential,Los Angeles,False
+3579,US,residential,Chicago,False
+3580,US,hosting,New York,True
+3581,US,mobile,Dallas,False
+3582,US,residential,Chicago,False
+3583,FR,residential,Lyon,False
+3584,US,mobile,New York,False
+3585,US,mobile,Dallas,False
+3586,US,residential,New York,False
+3587,DE,residential,Berlin,False
+3588,GB,mobile,London,False
+3589,GB,mobile,Birmingham,False
+3590,GB,residential,Birmingham,False
+3591,NL,unknown,Rotterdam,True
+3592,US,residential,Seattle,False
+3593,FR,residential,Marseille,False
+3594,US,residential,Seattle,False
+3595,US,datacenter,Dallas,True
+3596,US,unknown,Los Angeles,True
+3597,US,residential,Miami,False
+3598,US,residential,Los Angeles,False
+3599,ES,mobile,Madrid,False
+3600,US,residential,Los Angeles,False
+3601,GB,residential,London,False
+3602,FR,hosting,Marseille,True
+3603,US,mobile,Chicago,False
+3604,US,residential,Miami,False
+3605,CA,residential,Vancouver,False
+3606,US,residential,Miami,False
+3607,GB,residential,Birmingham,False
+3608,US,residential,Los Angeles,False
+3609,US,residential,Chicago,False
+3610,GB,residential,Birmingham,False
+3611,IT,residential,Milan,False
+3612,US,mobile,Chicago,False
+3613,GB,datacenter,Birmingham,True
+3614,US,datacenter,Chicago,True
+3615,FR,residential,Marseille,False
+3616,US,residential,Seattle,False
+3617,IT,unknown,Rome,True
+3618,US,residential,Los Angeles,False
+3619,IT,datacenter,Milan,True
+3620,FR,residential,Paris,False
+3621,FR,datacenter,Lyon,True
+3622,FR,mobile,Marseille,False
+3623,FR,mobile,Paris,False
+3624,DE,unknown,Frankfurt,True
+3625,ES,hosting,Madrid,True
+3626,US,residential,Los Angeles,False
+3627,NL,residential,Amsterdam,False
+3628,US,residential,Seattle,False
+3629,GB,residential,Manchester,False
+3630,GB,residential,London,False
+3631,FR,unknown,Marseille,True
+3632,GB,residential,Manchester,False
+3633,US,hosting,Dallas,True
+3634,GB,residential,London,False
+3635,US,residential,Miami,False
+3636,US,residential,Seattle,False
+3637,FR,mobile,Lyon,False
+3638,FR,residential,Marseille,False
+3639,FR,residential,Lyon,False
+3640,CA,datacenter,Vancouver,True
+3641,US,mobile,Dallas,False
+3642,US,residential,New York,False
+3643,US,residential,Seattle,False
+3644,US,residential,New York,False
+3645,US,mobile,Dallas,False
+3646,FR,unknown,Marseille,True
+3647,US,residential,Seattle,False
+3648,GB,residential,Manchester,False
+3649,US,unknown,Seattle,True
+3650,CA,residential,Vancouver,False
+3651,US,mobile,Dallas,False
+3652,NL,residential,Rotterdam,False
+3653,US,unknown,Chicago,True
+3654,GB,residential,Birmingham,False
+3655,GB,residential,London,False
+3656,DE,residential,Frankfurt,False
+3657,US,residential,New York,False
+3658,NL,unknown,Rotterdam,True
+3659,FR,residential,Marseille,False
+3660,FR,mobile,Marseille,False
+3661,US,mobile,Seattle,False
+3662,DE,residential,Munich,False
+3663,CA,residential,Toronto,False
+3664,US,mobile,Miami,False
+3665,DE,mobile,Munich,False
+3666,CA,mobile,Toronto,False
+3667,US,residential,Dallas,False
+3668,US,mobile,Los Angeles,False
+3669,CA,residential,Vancouver,False
+3670,ES,mobile,Barcelona,False
+3671,NL,residential,Rotterdam,False
+3672,FR,mobile,Lyon,False
+3673,US,residential,Chicago,False
+3674,US,residential,Miami,False
+3675,US,residential,Miami,False
+3676,US,datacenter,Los Angeles,True
+3677,US,residential,Miami,False
+3678,US,residential,Dallas,False
+3679,US,mobile,Chicago,False
+3680,CA,residential,Montreal,False
+3681,US,residential,New York,False
+3682,US,residential,New York,False
+3683,US,residential,New York,False
+3684,US,residential,Seattle,False
+3685,DE,residential,Munich,False
+3686,US,hosting,New York,True
+3687,US,residential,New York,False
+3688,GB,residential,London,False
+3689,US,mobile,Dallas,False
+3690,CA,hosting,Vancouver,True
+3691,US,residential,New York,False
+3692,US,mobile,Dallas,False
+3693,US,residential,Los Angeles,False
+3694,US,residential,Seattle,False
+3695,US,mobile,Los Angeles,False
+3696,US,residential,Seattle,False
+3697,US,datacenter,Chicago,True
+3698,CA,datacenter,Toronto,True
+3699,US,residential,Chicago,False
+3700,US,residential,New York,False
+3701,IT,mobile,Milan,False
+3702,US,residential,Chicago,False
+3703,US,residential,New York,False
+3704,FR,residential,Lyon,False
+3705,US,residential,Seattle,False
+3706,FR,mobile,Marseille,False
+3707,US,residential,Los Angeles,False
+3708,US,residential,New York,False
+3709,US,residential,Dallas,False
+3710,CA,mobile,Montreal,False
+3711,US,mobile,Chicago,False
+3712,US,residential,Seattle,False
+3713,IT,residential,Rome,False
+3714,US,residential,Dallas,False
+3715,GB,residential,Birmingham,False
+3716,GB,hosting,London,True
+3717,US,hosting,Seattle,True
+3718,CA,residential,Toronto,False
+3719,NL,residential,Amsterdam,False
+3720,DE,residential,Berlin,False
+3721,US,hosting,Dallas,True
+3722,US,residential,New York,False
+3723,US,mobile,Los Angeles,False
+3724,CA,residential,Montreal,False
+3725,US,datacenter,Los Angeles,True
+3726,US,hosting,Miami,True
+3727,US,mobile,Seattle,False
+3728,US,mobile,Dallas,False
+3729,CA,residential,Toronto,False
+3730,DE,mobile,Berlin,False
+3731,US,residential,Seattle,False
+3732,US,mobile,Chicago,False
+3733,FR,unknown,Paris,True
+3734,FR,datacenter,Lyon,True
+3735,FR,residential,Marseille,False
+3736,US,unknown,Los Angeles,True
+3737,US,mobile,Dallas,False
+3738,US,residential,New York,False
+3739,FR,mobile,Paris,False
+3740,US,datacenter,Dallas,True
+3741,ES,residential,Madrid,False
+3742,US,mobile,Seattle,False
+3743,US,hosting,New York,True
+3744,US,residential,New York,False
+3745,US,residential,Chicago,False
+3746,FR,residential,Lyon,False
+3747,US,mobile,Chicago,False
+3748,US,residential,Los Angeles,False
+3749,US,residential,Dallas,False
+3750,US,residential,Los Angeles,False
+3751,US,hosting,Seattle,True
+3752,US,residential,Seattle,False
+3753,US,datacenter,Los Angeles,True
+3754,US,residential,New York,False
+3755,IT,datacenter,Rome,True
+3756,US,residential,Miami,False
+3757,GB,residential,Birmingham,False
+3758,GB,residential,London,False
+3759,ES,residential,Barcelona,False
+3760,US,residential,Chicago,False
+3761,US,residential,Seattle,False
+3762,US,residential,Los Angeles,False
+3763,US,residential,Seattle,False
+3764,US,residential,Seattle,False
+3765,US,datacenter,Los Angeles,True
+3766,GB,residential,Manchester,False
+3767,US,hosting,Miami,True
+3768,ES,residential,Valencia,False
+3769,US,residential,Dallas,False
+3770,CA,residential,Toronto,False
+3771,DE,residential,Berlin,False
+3772,US,datacenter,New York,True
+3773,ES,residential,Madrid,False
+3774,US,residential,New York,False
+3775,IT,residential,Milan,False
+3776,US,unknown,Chicago,True
+3777,GB,hosting,Manchester,True
+3778,US,residential,Chicago,False
+3779,US,residential,Los Angeles,False
+3780,US,residential,Los Angeles,False
+3781,US,residential,Chicago,False
+3782,US,residential,Seattle,False
+3783,DE,residential,Berlin,False
+3784,DE,residential,Berlin,False
+3785,US,residential,Miami,False
+3786,US,residential,Miami,False
+3787,US,residential,Miami,False
+3788,CA,mobile,Montreal,False
+3789,US,mobile,Miami,False
+3790,DE,residential,Munich,False
+3791,DE,residential,Frankfurt,False
+3792,CA,residential,Toronto,False
+3793,GB,residential,Birmingham,False
+3794,IT,residential,Milan,False
+3795,ES,mobile,Madrid,False
+3796,CA,mobile,Montreal,False
+3797,US,residential,Miami,False
+3798,US,mobile,Miami,False
+3799,US,residential,Los Angeles,False
+3800,US,residential,Seattle,False
+3801,GB,mobile,Manchester,False
+3802,IT,datacenter,Milan,True
+3803,US,residential,Seattle,False
+3804,US,mobile,New York,False
+3805,US,residential,Los Angeles,False
+3806,FR,residential,Lyon,False
+3807,US,datacenter,Dallas,True
+3808,US,datacenter,New York,True
+3809,US,residential,Los Angeles,False
+3810,FR,residential,Lyon,False
+3811,US,residential,Seattle,False
+3812,GB,residential,Birmingham,False
+3813,US,residential,New York,False
+3814,GB,datacenter,Birmingham,True
+3815,US,datacenter,New York,True
+3816,FR,mobile,Lyon,False
+3817,DE,residential,Munich,False
+3818,US,hosting,Los Angeles,True
+3819,US,unknown,Dallas,True
+3820,US,mobile,Miami,False
+3821,US,residential,Dallas,False
+3822,GB,residential,Manchester,False
+3823,IT,datacenter,Rome,True
+3824,GB,residential,Manchester,False
+3825,US,residential,New York,False
+3826,CA,datacenter,Toronto,True
+3827,DE,residential,Frankfurt,False
+3828,NL,hosting,Amsterdam,True
+3829,US,residential,New York,False
+3830,US,residential,Chicago,False
+3831,US,mobile,Los Angeles,False
+3832,US,residential,New York,False
+3833,US,mobile,New York,False
+3834,US,residential,Dallas,False
+3835,US,residential,Miami,False
+3836,US,residential,Chicago,False
+3837,US,datacenter,Seattle,True
+3838,FR,residential,Marseille,False
+3839,US,residential,Miami,False
+3840,GB,residential,Manchester,False
+3841,US,unknown,Dallas,True
+3842,US,residential,Seattle,False
+3843,IT,datacenter,Milan,True
+3844,GB,residential,London,False
+3845,GB,residential,Birmingham,False
+3846,CA,residential,Montreal,False
+3847,US,datacenter,Miami,True
+3848,GB,mobile,Birmingham,False
+3849,US,datacenter,Los Angeles,True
+3850,FR,residential,Lyon,False
+3851,CA,hosting,Toronto,True
+3852,DE,residential,Munich,False
+3853,FR,mobile,Paris,False
+3854,FR,residential,Marseille,False
+3855,US,datacenter,Los Angeles,True
+3856,US,datacenter,Los Angeles,True
+3857,FR,residential,Marseille,False
+3858,US,residential,Chicago,False
+3859,US,datacenter,Dallas,True
+3860,US,datacenter,Miami,True
+3861,US,mobile,Seattle,False
+3862,CA,hosting,Montreal,True
+3863,ES,mobile,Valencia,False
+3864,US,mobile,Seattle,False
+3865,DE,residential,Berlin,False
+3866,US,residential,Chicago,False
+3867,CA,mobile,Montreal,False
+3868,DE,residential,Munich,False
+3869,GB,mobile,Birmingham,False
+3870,US,hosting,Los Angeles,True
+3871,US,residential,New York,False
+3872,ES,residential,Madrid,False
+3873,US,residential,New York,False
+3874,US,residential,Dallas,False
+3875,US,residential,New York,False
+3876,FR,mobile,Lyon,False
+3877,CA,mobile,Montreal,False
+3878,CA,mobile,Montreal,False
+3879,GB,residential,London,False
+3880,DE,residential,Munich,False
+3881,US,mobile,Seattle,False
+3882,US,residential,Seattle,False
+3883,US,mobile,Seattle,False
+3884,US,hosting,Seattle,True
+3885,US,residential,Los Angeles,False
+3886,GB,residential,London,False
+3887,ES,residential,Madrid,False
+3888,GB,residential,Birmingham,False
+3889,US,residential,Los Angeles,False
+3890,CA,residential,Montreal,False
+3891,US,residential,New York,False
+3892,DE,residential,Berlin,False
+3893,NL,residential,Rotterdam,False
+3894,GB,mobile,Manchester,False
+3895,US,unknown,Miami,True
+3896,US,residential,Miami,False
+3897,DE,residential,Frankfurt,False
+3898,US,residential,Chicago,False
+3899,US,residential,Los Angeles,False
+3900,US,residential,Chicago,False
+3901,GB,residential,London,False
+3902,US,hosting,Seattle,True
+3903,US,mobile,Chicago,False
+3904,US,residential,Seattle,False
+3905,US,residential,New York,False
+3906,US,residential,New York,False
+3907,GB,mobile,Manchester,False
+3908,CA,residential,Vancouver,False
+3909,ES,residential,Barcelona,False
+3910,US,residential,Miami,False
+3911,US,residential,New York,False
+3912,US,residential,Chicago,False
+3913,US,residential,Seattle,False
+3914,US,mobile,Miami,False
+3915,US,residential,Seattle,False
+3916,GB,unknown,London,True
+3917,US,mobile,Dallas,False
+3918,US,hosting,Dallas,True
+3919,GB,hosting,Birmingham,True
+3920,CA,datacenter,Vancouver,True
+3921,US,residential,New York,False
+3922,NL,residential,Rotterdam,False
+3923,US,residential,Miami,False
+3924,US,residential,Los Angeles,False
+3925,US,residential,Chicago,False
+3926,US,residential,Los Angeles,False
+3927,US,datacenter,Chicago,True
+3928,CA,mobile,Toronto,False
+3929,ES,unknown,Valencia,True
+3930,US,residential,Seattle,False
+3931,US,residential,Seattle,False
+3932,ES,residential,Madrid,False
+3933,US,residential,Los Angeles,False
+3934,US,residential,Seattle,False
+3935,US,unknown,Miami,True
+3936,US,residential,New York,False
+3937,US,residential,New York,False
+3938,US,residential,New York,False
+3939,US,hosting,Los Angeles,True
+3940,IT,mobile,Rome,False
+3941,US,datacenter,Dallas,True
+3942,DE,residential,Munich,False
+3943,US,mobile,Dallas,False
+3944,US,mobile,Los Angeles,False
+3945,US,residential,Los Angeles,False
+3946,NL,mobile,Amsterdam,False
+3947,GB,mobile,Birmingham,False
+3948,US,residential,Seattle,False
+3949,NL,residential,Rotterdam,False
+3950,GB,residential,London,False
+3951,NL,mobile,Rotterdam,False
+3952,GB,residential,London,False
+3953,US,residential,Dallas,False
+3954,CA,residential,Montreal,False
+3955,IT,residential,Milan,False
+3956,US,residential,Chicago,False
+3957,DE,mobile,Berlin,False
+3958,US,datacenter,Miami,True
+3959,US,residential,Chicago,False
+3960,US,residential,New York,False
+3961,US,datacenter,Miami,True
+3962,DE,residential,Frankfurt,False
+3963,US,residential,New York,False
+3964,US,residential,Los Angeles,False
+3965,CA,mobile,Toronto,False
+3966,NL,residential,Amsterdam,False
+3967,US,residential,Dallas,False
+3968,US,hosting,New York,True
+3969,US,residential,Dallas,False
+3970,US,residential,Chicago,False
+3971,CA,hosting,Vancouver,True
+3972,IT,residential,Milan,False
+3973,US,residential,New York,False
+3974,US,mobile,Miami,False
+3975,GB,hosting,Manchester,True
+3976,US,mobile,New York,False
+3977,US,datacenter,Chicago,True
+3978,CA,mobile,Toronto,False
+3979,US,residential,Chicago,False
+3980,US,mobile,Miami,False
+3981,US,mobile,Chicago,False
+3982,ES,residential,Valencia,False
+3983,US,residential,Miami,False
+3984,US,mobile,Los Angeles,False
+3985,US,unknown,Dallas,True
+3986,US,mobile,Chicago,False
+3987,US,mobile,Miami,False
+3988,FR,residential,Lyon,False
+3989,US,residential,Los Angeles,False
+3990,DE,residential,Frankfurt,False
+3991,US,residential,Miami,False
+3992,US,mobile,Los Angeles,False
+3993,US,residential,Los Angeles,False
+3994,US,residential,New York,False
+3995,ES,residential,Barcelona,False
+3996,US,residential,New York,False
+3997,CA,residential,Toronto,False
+3998,ES,residential,Valencia,False
+3999,US,residential,Chicago,False
+4000,US,residential,Seattle,False
+4001,US,residential,Seattle,False
+4002,US,residential,New York,False
+4003,GB,residential,Manchester,False
+4004,FR,residential,Paris,False
+4005,GB,residential,Birmingham,False
+4006,US,datacenter,Dallas,True
+4007,US,residential,Seattle,False
+4008,GB,residential,Birmingham,False
+4009,NL,datacenter,Rotterdam,True
+4010,GB,hosting,London,True
+4011,US,residential,Los Angeles,False
+4012,US,residential,Miami,False
+4013,FR,residential,Paris,False
+4014,US,mobile,Dallas,False
+4015,US,residential,Dallas,False
+4016,CA,mobile,Toronto,False
+4017,US,mobile,Los Angeles,False
+4018,US,hosting,Seattle,True
+4019,US,datacenter,Chicago,True
+4020,NL,residential,Amsterdam,False
+4021,US,residential,New York,False
+4022,NL,residential,Amsterdam,False
+4023,US,residential,Miami,False
+4024,FR,hosting,Lyon,True
+4025,NL,residential,Rotterdam,False
+4026,US,mobile,Dallas,False
+4027,DE,hosting,Frankfurt,True
+4028,US,residential,New York,False
+4029,US,datacenter,Miami,True
+4030,CA,mobile,Toronto,False
+4031,FR,residential,Marseille,False
+4032,CA,residential,Toronto,False
+4033,US,residential,Seattle,False
+4034,US,residential,Dallas,False
+4035,FR,mobile,Paris,False
+4036,US,unknown,Miami,True
+4037,US,residential,Miami,False
+4038,US,residential,New York,False
+4039,US,residential,Dallas,False
+4040,US,hosting,Seattle,True
+4041,DE,mobile,Berlin,False
+4042,FR,residential,Paris,False
+4043,CA,datacenter,Vancouver,True
+4044,GB,hosting,Manchester,True
+4045,US,residential,Chicago,False
+4046,US,residential,Dallas,False
+4047,GB,residential,Birmingham,False
+4048,IT,residential,Milan,False
+4049,US,residential,Chicago,False
+4050,IT,residential,Milan,False
+4051,IT,datacenter,Milan,True
+4052,US,residential,Los Angeles,False
+4053,ES,residential,Madrid,False
+4054,GB,residential,London,False
+4055,US,residential,Los Angeles,False
+4056,US,mobile,Miami,False
+4057,CA,residential,Toronto,False
+4058,FR,unknown,Paris,True
+4059,US,residential,New York,False
+4060,US,residential,Los Angeles,False
+4061,GB,datacenter,Manchester,True
+4062,US,unknown,Dallas,True
+4063,ES,hosting,Barcelona,True
+4064,NL,datacenter,Rotterdam,True
+4065,CA,unknown,Toronto,True
+4066,US,datacenter,Miami,True
+4067,NL,residential,Rotterdam,False
+4068,DE,datacenter,Berlin,True
+4069,US,residential,Dallas,False
+4070,CA,residential,Vancouver,False
+4071,US,residential,Dallas,False
+4072,US,mobile,Chicago,False
+4073,US,mobile,New York,False
+4074,US,datacenter,New York,True
+4075,FR,residential,Paris,False
+4076,US,residential,Seattle,False
+4077,GB,residential,Manchester,False
+4078,NL,residential,Amsterdam,False
+4079,CA,mobile,Toronto,False
+4080,DE,residential,Munich,False
+4081,ES,residential,Madrid,False
+4082,GB,residential,London,False
+4083,GB,mobile,Birmingham,False
+4084,US,residential,Los Angeles,False
+4085,US,residential,Chicago,False
+4086,US,residential,Dallas,False
+4087,US,unknown,Miami,True
+4088,US,unknown,New York,True
+4089,ES,mobile,Valencia,False
+4090,ES,mobile,Barcelona,False
+4091,US,residential,Chicago,False
+4092,US,residential,Los Angeles,False
+4093,NL,mobile,Amsterdam,False
+4094,CA,mobile,Vancouver,False
+4095,DE,residential,Munich,False
+4096,US,residential,Miami,False
+4097,US,residential,Seattle,False
+4098,US,mobile,Miami,False
+4099,US,mobile,Los Angeles,False
+4100,ES,datacenter,Madrid,True
+4101,US,mobile,Dallas,False
+4102,US,residential,New York,False
+4103,DE,datacenter,Berlin,True
+4104,US,residential,New York,False
+4105,US,datacenter,New York,True
+4106,ES,residential,Madrid,False
+4107,FR,residential,Paris,False
+4108,IT,residential,Rome,False
+4109,CA,residential,Toronto,False
+4110,GB,hosting,Manchester,True
+4111,US,residential,Chicago,False
+4112,US,residential,Seattle,False
+4113,US,residential,Seattle,False
+4114,CA,mobile,Montreal,False
+4115,US,residential,New York,False
+4116,ES,residential,Valencia,False
+4117,GB,residential,Birmingham,False
+4118,US,residential,Chicago,False
+4119,US,residential,New York,False
+4120,GB,residential,London,False
+4121,FR,residential,Paris,False
+4122,FR,residential,Paris,False
+4123,CA,residential,Montreal,False
+4124,US,residential,Dallas,False
+4125,DE,residential,Berlin,False
+4126,DE,hosting,Berlin,True
+4127,FR,mobile,Lyon,False
+4128,US,residential,New York,False
+4129,GB,residential,London,False
+4130,NL,datacenter,Rotterdam,True
+4131,US,residential,New York,False
+4132,GB,datacenter,London,True
+4133,US,mobile,Miami,False
+4134,US,residential,Dallas,False
+4135,US,datacenter,Seattle,True
+4136,ES,residential,Barcelona,False
+4137,US,mobile,Dallas,False
+4138,IT,residential,Rome,False
+4139,DE,residential,Munich,False
+4140,US,residential,Seattle,False
+4141,US,residential,Dallas,False
+4142,US,residential,Los Angeles,False
+4143,FR,residential,Lyon,False
+4144,US,hosting,Los Angeles,True
+4145,US,residential,Los Angeles,False
+4146,US,mobile,Chicago,False
+4147,US,hosting,Chicago,True
+4148,GB,residential,Manchester,False
+4149,US,residential,Los Angeles,False
+4150,US,mobile,New York,False
+4151,US,mobile,Miami,False
+4152,US,residential,Miami,False
+4153,DE,residential,Frankfurt,False
+4154,CA,residential,Toronto,False
+4155,GB,residential,Birmingham,False
+4156,US,residential,Chicago,False
+4157,US,residential,Dallas,False
+4158,DE,residential,Munich,False
+4159,US,mobile,Miami,False
+4160,US,datacenter,Dallas,True
+4161,US,datacenter,New York,True
+4162,US,residential,New York,False
+4163,CA,hosting,Vancouver,True
+4164,US,residential,Dallas,False
+4165,US,hosting,Los Angeles,True
+4166,CA,mobile,Vancouver,False
+4167,FR,residential,Paris,False
+4168,US,mobile,Seattle,False
+4169,US,residential,Miami,False
+4170,US,residential,Los Angeles,False
+4171,US,residential,Seattle,False
+4172,US,datacenter,Miami,True
+4173,US,hosting,New York,True
+4174,US,datacenter,Dallas,True
+4175,DE,hosting,Frankfurt,True
+4176,US,unknown,Chicago,True
+4177,FR,residential,Lyon,False
+4178,US,residential,Miami,False
+4179,CA,mobile,Vancouver,False
+4180,IT,residential,Milan,False
+4181,NL,residential,Rotterdam,False
+4182,US,mobile,Dallas,False
+4183,US,residential,Chicago,False
+4184,ES,residential,Madrid,False
+4185,US,mobile,New York,False
+4186,ES,residential,Barcelona,False
+4187,GB,residential,Birmingham,False
+4188,NL,residential,Amsterdam,False
+4189,GB,mobile,London,False
+4190,IT,residential,Milan,False
+4191,US,mobile,New York,False
+4192,US,hosting,Dallas,True
+4193,US,datacenter,Miami,True
+4194,US,hosting,Chicago,True
+4195,US,hosting,Miami,True
+4196,ES,residential,Madrid,False
+4197,CA,datacenter,Toronto,True
+4198,GB,residential,London,False
+4199,US,residential,Los Angeles,False
+4200,IT,mobile,Rome,False
+4201,US,residential,Chicago,False
+4202,US,residential,Miami,False
+4203,DE,mobile,Frankfurt,False
+4204,FR,residential,Paris,False
+4205,US,residential,Los Angeles,False
+4206,US,hosting,Miami,True
+4207,US,residential,Dallas,False
+4208,US,mobile,Chicago,False
+4209,DE,residential,Berlin,False
+4210,DE,hosting,Berlin,True
+4211,US,residential,Los Angeles,False
+4212,US,residential,Miami,False
+4213,US,residential,Chicago,False
+4214,CA,datacenter,Montreal,True
+4215,ES,residential,Valencia,False
+4216,GB,mobile,Manchester,False
+4217,US,residential,Miami,False
+4218,US,hosting,New York,True
+4219,NL,residential,Rotterdam,False
+4220,US,residential,Miami,False
+4221,US,mobile,Miami,False
+4222,US,mobile,Los Angeles,False
+4223,US,mobile,Miami,False
+4224,NL,residential,Amsterdam,False
+4225,US,mobile,Dallas,False
+4226,GB,residential,Birmingham,False
+4227,US,hosting,Chicago,True
+4228,US,residential,Los Angeles,False
+4229,GB,residential,Manchester,False
+4230,DE,datacenter,Berlin,True
+4231,US,residential,New York,False
+4232,DE,unknown,Berlin,True
+4233,NL,mobile,Amsterdam,False
+4234,NL,mobile,Amsterdam,False
+4235,US,residential,New York,False
+4236,US,mobile,Miami,False
+4237,GB,residential,Manchester,False
+4238,GB,datacenter,London,True
+4239,US,residential,Chicago,False
+4240,US,residential,Miami,False
+4241,CA,residential,Toronto,False
+4242,US,datacenter,Los Angeles,True
+4243,US,mobile,Chicago,False
+4244,CA,mobile,Montreal,False
+4245,GB,residential,London,False
+4246,US,residential,Chicago,False
+4247,FR,residential,Paris,False
+4248,US,residential,New York,False
+4249,US,datacenter,Los Angeles,True
+4250,NL,residential,Amsterdam,False
+4251,US,residential,New York,False
+4252,US,datacenter,Miami,True
+4253,US,unknown,Chicago,True
+4254,US,mobile,New York,False
+4255,US,residential,Chicago,False
+4256,NL,residential,Rotterdam,False
+4257,US,residential,Miami,False
+4258,US,mobile,New York,False
+4259,ES,residential,Barcelona,False
+4260,US,residential,Chicago,False
+4261,GB,residential,Manchester,False
+4262,US,mobile,Los Angeles,False
+4263,NL,residential,Amsterdam,False
+4264,US,residential,Seattle,False
+4265,GB,residential,Manchester,False
+4266,FR,residential,Marseille,False
+4267,US,residential,Dallas,False
+4268,DE,residential,Frankfurt,False
+4269,DE,mobile,Munich,False
+4270,NL,datacenter,Amsterdam,True
+4271,ES,datacenter,Valencia,True
+4272,US,residential,Miami,False
+4273,CA,hosting,Montreal,True
+4274,ES,residential,Valencia,False
+4275,US,mobile,Chicago,False
+4276,CA,mobile,Toronto,False
+4277,US,residential,Seattle,False
+4278,GB,residential,Birmingham,False
+4279,DE,hosting,Berlin,True
+4280,GB,mobile,Manchester,False
+4281,IT,residential,Milan,False
+4282,US,residential,Seattle,False
+4283,CA,mobile,Montreal,False
+4284,US,unknown,Chicago,True
+4285,IT,mobile,Rome,False
+4286,ES,mobile,Madrid,False
+4287,IT,hosting,Rome,True
+4288,IT,mobile,Milan,False
+4289,ES,hosting,Valencia,True
+4290,NL,residential,Amsterdam,False
+4291,US,mobile,Los Angeles,False
+4292,US,mobile,Miami,False
+4293,ES,residential,Barcelona,False
+4294,GB,residential,Birmingham,False
+4295,FR,hosting,Paris,True
+4296,DE,residential,Frankfurt,False
+4297,US,residential,Miami,False
+4298,ES,mobile,Madrid,False
+4299,DE,residential,Munich,False
+4300,CA,residential,Toronto,False
+4301,US,datacenter,Chicago,True
+4302,CA,residential,Montreal,False
+4303,US,residential,New York,False
+4304,DE,residential,Berlin,False
+4305,ES,hosting,Barcelona,True
+4306,US,residential,Chicago,False
+4307,US,residential,Los Angeles,False
+4308,US,residential,Seattle,False
+4309,DE,residential,Berlin,False
+4310,FR,unknown,Marseille,True
+4311,US,hosting,Seattle,True
+4312,US,residential,Seattle,False
+4313,FR,mobile,Marseille,False
+4314,US,residential,Chicago,False
+4315,US,residential,Dallas,False
+4316,US,residential,New York,False
+4317,ES,mobile,Barcelona,False
+4318,US,residential,Los Angeles,False
+4319,US,mobile,Los Angeles,False
+4320,NL,residential,Amsterdam,False
+4321,US,residential,Chicago,False
+4322,GB,datacenter,Manchester,True
+4323,US,residential,New York,False
+4324,GB,mobile,Birmingham,False
+4325,US,datacenter,New York,True
+4326,CA,residential,Toronto,False
+4327,US,hosting,Dallas,True
+4328,DE,mobile,Munich,False
+4329,GB,mobile,Birmingham,False
+4330,NL,residential,Rotterdam,False
+4331,US,mobile,Los Angeles,False
+4332,DE,datacenter,Munich,True
+4333,NL,mobile,Rotterdam,False
+4334,US,residential,Dallas,False
+4335,US,mobile,Chicago,False
+4336,DE,unknown,Frankfurt,True
+4337,US,residential,Dallas,False
+4338,US,mobile,New York,False
+4339,US,datacenter,Dallas,True
+4340,NL,mobile,Amsterdam,False
+4341,US,residential,Los Angeles,False
+4342,US,datacenter,Dallas,True
+4343,US,hosting,New York,True
+4344,ES,mobile,Madrid,False
+4345,US,residential,Chicago,False
+4346,US,residential,New York,False
+4347,NL,residential,Rotterdam,False
+4348,CA,mobile,Vancouver,False
+4349,FR,mobile,Paris,False
+4350,US,residential,New York,False
+4351,US,residential,Chicago,False
+4352,ES,residential,Madrid,False
+4353,IT,mobile,Milan,False
+4354,CA,residential,Toronto,False
+4355,ES,residential,Valencia,False
+4356,FR,residential,Paris,False
+4357,US,datacenter,Miami,True
+4358,NL,residential,Amsterdam,False
+4359,US,mobile,Chicago,False
+4360,ES,residential,Valencia,False
+4361,US,residential,Miami,False
+4362,US,residential,Dallas,False
+4363,DE,residential,Frankfurt,False
+4364,NL,residential,Amsterdam,False
+4365,US,residential,Dallas,False
+4366,US,residential,Seattle,False
+4367,GB,residential,London,False
+4368,US,hosting,Miami,True
+4369,US,mobile,Dallas,False
+4370,US,residential,Los Angeles,False
+4371,US,residential,New York,False
+4372,GB,unknown,London,True
+4373,US,residential,Chicago,False
+4374,DE,hosting,Berlin,True
+4375,US,mobile,Los Angeles,False
+4376,ES,residential,Barcelona,False
+4377,CA,unknown,Montreal,True
+4378,US,residential,Miami,False
+4379,US,residential,Seattle,False
+4380,US,residential,Seattle,False
+4381,US,mobile,Miami,False
+4382,US,residential,Chicago,False
+4383,CA,residential,Montreal,False
+4384,FR,mobile,Lyon,False
+4385,US,residential,Chicago,False
+4386,US,residential,Los Angeles,False
+4387,FR,residential,Paris,False
+4388,GB,datacenter,London,True
+4389,US,hosting,Dallas,True
+4390,US,mobile,Miami,False
+4391,US,residential,Miami,False
+4392,US,residential,Dallas,False
+4393,ES,residential,Madrid,False
+4394,CA,hosting,Toronto,True
+4395,FR,mobile,Lyon,False
+4396,FR,residential,Paris,False
+4397,US,residential,Dallas,False
+4398,US,residential,New York,False
+4399,IT,datacenter,Milan,True
+4400,US,hosting,Seattle,True
+4401,US,residential,Seattle,False
+4402,US,datacenter,Miami,True
+4403,US,residential,Dallas,False
+4404,US,residential,Los Angeles,False
+4405,US,residential,New York,False
+4406,US,residential,New York,False
+4407,US,residential,Los Angeles,False
+4408,US,residential,Los Angeles,False
+4409,US,datacenter,Seattle,True
+4410,US,residential,Chicago,False
+4411,CA,residential,Toronto,False
+4412,NL,residential,Rotterdam,False
+4413,DE,unknown,Berlin,True
+4414,FR,residential,Lyon,False
+4415,GB,residential,Manchester,False
+4416,NL,unknown,Rotterdam,True
+4417,NL,residential,Rotterdam,False
+4418,DE,residential,Frankfurt,False
+4419,GB,residential,Manchester,False
+4420,US,residential,New York,False
+4421,US,residential,Seattle,False
+4422,US,mobile,Miami,False
+4423,GB,residential,Manchester,False
+4424,US,hosting,Los Angeles,True
+4425,DE,residential,Munich,False
+4426,US,residential,Dallas,False
+4427,US,residential,Chicago,False
+4428,US,residential,Los Angeles,False
+4429,GB,residential,Manchester,False
+4430,US,unknown,New York,True
+4431,US,residential,Chicago,False
+4432,GB,residential,Manchester,False
+4433,ES,residential,Barcelona,False
+4434,CA,residential,Vancouver,False
+4435,US,mobile,Los Angeles,False
+4436,DE,residential,Munich,False
+4437,GB,residential,Birmingham,False
+4438,US,hosting,New York,True
+4439,US,residential,Los Angeles,False
+4440,NL,residential,Amsterdam,False
+4441,NL,mobile,Amsterdam,False
+4442,US,residential,Seattle,False
+4443,CA,residential,Vancouver,False
+4444,US,residential,Miami,False
+4445,GB,mobile,Manchester,False
+4446,US,residential,Miami,False
+4447,US,datacenter,Los Angeles,True
+4448,US,mobile,Miami,False
+4449,GB,mobile,London,False
+4450,US,unknown,Dallas,True
+4451,US,datacenter,Miami,True
+4452,GB,residential,Manchester,False
+4453,DE,mobile,Frankfurt,False
+4454,FR,datacenter,Marseille,True
+4455,US,residential,Dallas,False
+4456,GB,mobile,Birmingham,False
+4457,ES,residential,Madrid,False
+4458,ES,datacenter,Barcelona,True
+4459,US,mobile,Chicago,False
+4460,US,hosting,New York,True
+4461,ES,mobile,Barcelona,False
+4462,US,datacenter,Seattle,True
+4463,DE,residential,Berlin,False
+4464,ES,datacenter,Valencia,True
+4465,GB,hosting,Birmingham,True
+4466,GB,datacenter,Birmingham,True
+4467,US,mobile,Miami,False
+4468,US,hosting,Seattle,True
+4469,GB,residential,Birmingham,False
+4470,DE,residential,Berlin,False
+4471,US,unknown,New York,True
+4472,US,mobile,Dallas,False
+4473,US,residential,Los Angeles,False
+4474,CA,residential,Toronto,False
+4475,US,mobile,Los Angeles,False
+4476,US,mobile,Los Angeles,False
+4477,US,residential,Los Angeles,False
+4478,DE,residential,Berlin,False
+4479,US,datacenter,Dallas,True
+4480,US,unknown,New York,True
+4481,US,mobile,Seattle,False
+4482,FR,mobile,Lyon,False
+4483,US,residential,Los Angeles,False
+4484,US,residential,Seattle,False
+4485,US,residential,Los Angeles,False
+4486,US,residential,Miami,False
+4487,CA,residential,Vancouver,False
+4488,US,residential,Chicago,False
+4489,ES,residential,Valencia,False
+4490,DE,unknown,Berlin,True
+4491,DE,residential,Berlin,False
+4492,US,residential,Dallas,False
+4493,US,residential,Miami,False
+4494,CA,residential,Vancouver,False
+4495,US,mobile,Miami,False
+4496,US,residential,Chicago,False
+4497,US,mobile,Chicago,False
+4498,US,datacenter,Miami,True
+4499,US,mobile,Dallas,False
+4500,US,residential,New York,False
+4501,US,datacenter,Seattle,True
+4502,FR,residential,Marseille,False
+4503,DE,mobile,Frankfurt,False
+4504,US,mobile,Miami,False
+4505,DE,datacenter,Munich,True
+4506,NL,residential,Amsterdam,False
+4507,GB,residential,Manchester,False
+4508,DE,residential,Berlin,False
+4509,US,residential,Los Angeles,False
+4510,IT,datacenter,Rome,True
+4511,US,residential,New York,False
+4512,DE,datacenter,Frankfurt,True
+4513,US,residential,New York,False
+4514,US,mobile,Chicago,False
+4515,US,residential,Miami,False
+4516,US,mobile,Chicago,False
+4517,DE,datacenter,Munich,True
+4518,NL,residential,Rotterdam,False
+4519,US,mobile,Dallas,False
+4520,GB,mobile,Birmingham,False
+4521,DE,mobile,Munich,False
+4522,US,mobile,Miami,False
+4523,NL,datacenter,Rotterdam,True
+4524,US,residential,New York,False
+4525,ES,residential,Madrid,False
+4526,IT,unknown,Milan,True
+4527,US,datacenter,Dallas,True
+4528,ES,residential,Madrid,False
+4529,CA,residential,Montreal,False
+4530,DE,datacenter,Frankfurt,True
+4531,US,mobile,Seattle,False
+4532,FR,hosting,Marseille,True
+4533,CA,residential,Vancouver,False
+4534,US,residential,New York,False
+4535,CA,residential,Vancouver,False
+4536,GB,datacenter,Manchester,True
+4537,US,unknown,Seattle,True
+4538,NL,residential,Amsterdam,False
+4539,US,residential,New York,False
+4540,FR,residential,Marseille,False
+4541,US,datacenter,Dallas,True
+4542,ES,residential,Barcelona,False
+4543,FR,datacenter,Lyon,True
+4544,US,residential,New York,False
+4545,GB,residential,Manchester,False
+4546,US,mobile,Chicago,False
+4547,US,residential,Chicago,False
+4548,US,residential,Chicago,False
+4549,US,hosting,Dallas,True
+4550,NL,residential,Amsterdam,False
+4551,US,datacenter,Los Angeles,True
+4552,US,residential,Los Angeles,False
+4553,US,residential,Chicago,False
+4554,IT,residential,Milan,False
+4555,US,residential,Chicago,False
+4556,US,residential,Chicago,False
+4557,CA,mobile,Montreal,False
+4558,ES,residential,Barcelona,False
+4559,FR,residential,Marseille,False
+4560,GB,residential,Birmingham,False
+4561,US,datacenter,New York,True
+4562,DE,mobile,Berlin,False
+4563,FR,mobile,Lyon,False
+4564,FR,residential,Paris,False
+4565,US,residential,Dallas,False
+4566,US,residential,Seattle,False
+4567,US,residential,Dallas,False
+4568,DE,mobile,Frankfurt,False
+4569,GB,residential,Manchester,False
+4570,US,residential,New York,False
+4571,US,residential,Miami,False
+4572,NL,residential,Amsterdam,False
+4573,US,mobile,New York,False
+4574,CA,mobile,Vancouver,False
+4575,US,residential,Seattle,False
+4576,DE,hosting,Frankfurt,True
+4577,US,residential,Dallas,False
+4578,GB,hosting,London,True
+4579,CA,residential,Montreal,False
+4580,FR,residential,Marseille,False
+4581,US,residential,New York,False
+4582,GB,hosting,London,True
+4583,US,residential,Los Angeles,False
+4584,IT,mobile,Rome,False
+4585,CA,residential,Toronto,False
+4586,DE,hosting,Berlin,True
+4587,US,residential,New York,False
+4588,US,mobile,Dallas,False
+4589,US,residential,New York,False
+4590,US,mobile,Chicago,False
+4591,US,residential,Seattle,False
+4592,US,residential,Los Angeles,False
+4593,US,residential,Chicago,False
+4594,US,unknown,Chicago,True
+4595,US,residential,Dallas,False
+4596,US,unknown,Miami,True
+4597,FR,residential,Lyon,False
+4598,FR,residential,Marseille,False
+4599,US,residential,New York,False
+4600,GB,residential,Birmingham,False
+4601,DE,mobile,Berlin,False
+4602,US,residential,Los Angeles,False
+4603,CA,residential,Vancouver,False
+4604,DE,residential,Munich,False
+4605,CA,residential,Montreal,False
+4606,US,mobile,Dallas,False
+4607,US,residential,Los Angeles,False
+4608,US,residential,Dallas,False
+4609,DE,residential,Frankfurt,False
+4610,CA,mobile,Montreal,False
+4611,US,residential,Chicago,False
+4612,US,unknown,Chicago,True
+4613,US,mobile,Los Angeles,False
+4614,US,residential,Chicago,False
+4615,US,mobile,Seattle,False
+4616,US,datacenter,Seattle,True
+4617,US,datacenter,New York,True
+4618,US,residential,Chicago,False
+4619,US,hosting,New York,True
+4620,GB,residential,Manchester,False
+4621,IT,residential,Rome,False
+4622,ES,residential,Madrid,False
+4623,DE,residential,Frankfurt,False
+4624,DE,residential,Berlin,False
+4625,CA,mobile,Toronto,False
+4626,US,residential,Seattle,False
+4627,US,mobile,Los Angeles,False
+4628,US,residential,Seattle,False
+4629,CA,residential,Toronto,False
+4630,US,residential,Chicago,False
+4631,US,mobile,Seattle,False
+4632,GB,residential,Manchester,False
+4633,US,mobile,Miami,False
+4634,US,hosting,New York,True
+4635,FR,residential,Marseille,False
+4636,US,residential,New York,False
+4637,US,residential,Dallas,False
+4638,US,residential,Los Angeles,False
+4639,GB,residential,Birmingham,False
+4640,US,residential,Los Angeles,False
+4641,FR,datacenter,Marseille,True
+4642,US,residential,New York,False
+4643,US,datacenter,Los Angeles,True
+4644,US,mobile,Chicago,False
+4645,CA,datacenter,Montreal,True
+4646,FR,hosting,Lyon,True
+4647,US,residential,Seattle,False
+4648,US,datacenter,Seattle,True
+4649,US,residential,Seattle,False
+4650,ES,mobile,Barcelona,False
+4651,US,residential,Dallas,False
+4652,GB,unknown,Manchester,True
+4653,US,hosting,Chicago,True
+4654,GB,hosting,Manchester,True
+4655,ES,residential,Barcelona,False
+4656,CA,residential,Toronto,False
+4657,NL,residential,Rotterdam,False
+4658,CA,hosting,Vancouver,True
+4659,IT,datacenter,Milan,True
+4660,GB,residential,Birmingham,False
+4661,GB,residential,London,False
+4662,FR,residential,Paris,False
+4663,US,mobile,Miami,False
+4664,US,residential,Seattle,False
+4665,US,residential,Chicago,False
+4666,US,residential,Miami,False
+4667,NL,residential,Rotterdam,False
+4668,US,hosting,Chicago,True
+4669,US,mobile,Seattle,False
+4670,US,mobile,New York,False
+4671,CA,hosting,Vancouver,True
+4672,DE,residential,Berlin,False
+4673,CA,residential,Vancouver,False
+4674,GB,residential,Manchester,False
+4675,US,residential,Seattle,False
+4676,IT,mobile,Milan,False
+4677,US,hosting,Chicago,True
+4678,US,datacenter,Chicago,True
+4679,FR,residential,Marseille,False
+4680,US,residential,Seattle,False
+4681,DE,residential,Frankfurt,False
+4682,US,residential,Chicago,False
+4683,US,residential,Los Angeles,False
+4684,US,residential,Los Angeles,False
+4685,DE,residential,Frankfurt,False
+4686,US,mobile,Los Angeles,False
+4687,US,unknown,New York,True
+4688,GB,mobile,Birmingham,False
+4689,DE,residential,Munich,False
+4690,US,hosting,Seattle,True
+4691,US,residential,Chicago,False
+4692,FR,mobile,Marseille,False
+4693,US,residential,Los Angeles,False
+4694,IT,residential,Rome,False
+4695,US,residential,Seattle,False
+4696,US,hosting,Dallas,True
+4697,US,datacenter,Chicago,True
+4698,US,residential,Chicago,False
+4699,DE,residential,Munich,False
+4700,CA,residential,Vancouver,False
+4701,US,residential,Dallas,False
+4702,ES,residential,Valencia,False
+4703,FR,residential,Paris,False
+4704,US,mobile,Miami,False
+4705,US,residential,Seattle,False
+4706,US,residential,Miami,False
+4707,CA,mobile,Toronto,False
+4708,GB,residential,Manchester,False
+4709,US,datacenter,Seattle,True
+4710,GB,residential,Birmingham,False
+4711,IT,datacenter,Rome,True
+4712,CA,residential,Montreal,False
+4713,CA,residential,Montreal,False
+4714,US,residential,Seattle,False
+4715,US,residential,Dallas,False
+4716,NL,mobile,Rotterdam,False
+4717,DE,hosting,Frankfurt,True
+4718,GB,residential,Manchester,False
+4719,US,mobile,Los Angeles,False
+4720,DE,mobile,Frankfurt,False
+4721,GB,hosting,Birmingham,True
+4722,CA,residential,Toronto,False
+4723,CA,residential,Vancouver,False
+4724,ES,datacenter,Madrid,True
+4725,US,hosting,Dallas,True
+4726,US,residential,Los Angeles,False
+4727,ES,residential,Valencia,False
+4728,US,datacenter,Chicago,True
+4729,ES,residential,Valencia,False
+4730,US,residential,Miami,False
+4731,DE,mobile,Berlin,False
+4732,ES,residential,Valencia,False
+4733,CA,unknown,Vancouver,True
+4734,CA,residential,Montreal,False
+4735,US,residential,New York,False
+4736,US,residential,Los Angeles,False
+4737,ES,residential,Barcelona,False
+4738,FR,residential,Paris,False
+4739,US,datacenter,Seattle,True
+4740,DE,residential,Munich,False
+4741,US,mobile,Dallas,False
+4742,CA,residential,Vancouver,False
+4743,US,residential,Chicago,False
+4744,US,datacenter,Chicago,True
+4745,US,mobile,Miami,False
+4746,GB,residential,Manchester,False
+4747,GB,residential,Manchester,False
+4748,US,residential,New York,False
+4749,US,datacenter,Dallas,True
+4750,US,residential,New York,False
+4751,US,residential,Seattle,False
+4752,ES,residential,Valencia,False
+4753,ES,residential,Valencia,False
+4754,DE,unknown,Frankfurt,True
+4755,US,residential,New York,False
+4756,FR,residential,Lyon,False
+4757,US,residential,Los Angeles,False
+4758,CA,mobile,Montreal,False
+4759,GB,mobile,London,False
+4760,US,datacenter,Seattle,True
+4761,CA,residential,Vancouver,False
+4762,US,residential,Miami,False
+4763,US,residential,Chicago,False
+4764,US,mobile,Dallas,False
+4765,GB,residential,London,False
+4766,US,residential,Los Angeles,False
+4767,US,residential,Los Angeles,False
+4768,ES,residential,Madrid,False
+4769,NL,residential,Rotterdam,False
+4770,DE,datacenter,Munich,True
+4771,CA,mobile,Montreal,False
+4772,ES,unknown,Barcelona,True
+4773,CA,residential,Toronto,False
+4774,US,residential,Chicago,False
+4775,US,residential,Seattle,False
+4776,GB,residential,London,False
+4777,DE,mobile,Berlin,False
+4778,ES,residential,Barcelona,False
+4779,FR,residential,Lyon,False
+4780,CA,residential,Montreal,False
+4781,US,residential,Los Angeles,False
+4782,CA,residential,Vancouver,False
+4783,US,residential,Seattle,False
+4784,US,mobile,New York,False
+4785,DE,mobile,Berlin,False
+4786,US,mobile,Dallas,False
+4787,CA,residential,Vancouver,False
+4788,CA,mobile,Toronto,False
+4789,US,residential,Los Angeles,False
+4790,US,residential,Miami,False
+4791,US,mobile,Los Angeles,False
+4792,US,residential,Dallas,False
+4793,US,residential,New York,False
+4794,US,residential,Los Angeles,False
+4795,FR,datacenter,Marseille,True
+4796,US,residential,Dallas,False
+4797,US,residential,Seattle,False
+4798,ES,residential,Barcelona,False
+4799,CA,residential,Vancouver,False
+4800,US,residential,Dallas,False
+4801,DE,residential,Munich,False
+4802,US,mobile,Dallas,False
+4803,US,hosting,New York,True
+4804,CA,datacenter,Toronto,True
+4805,US,unknown,Miami,True
+4806,NL,datacenter,Amsterdam,True
+4807,US,mobile,Seattle,False
+4808,CA,residential,Vancouver,False
+4809,FR,residential,Paris,False
+4810,US,residential,Chicago,False
+4811,CA,residential,Montreal,False
+4812,IT,residential,Rome,False
+4813,FR,mobile,Paris,False
+4814,DE,mobile,Frankfurt,False
+4815,US,residential,New York,False
+4816,US,residential,Seattle,False
+4817,US,residential,Seattle,False
+4818,GB,unknown,London,True
+4819,US,hosting,Los Angeles,True
+4820,FR,residential,Marseille,False
+4821,US,mobile,Chicago,False
+4822,US,residential,Chicago,False
+4823,US,residential,Los Angeles,False
+4824,US,mobile,New York,False
+4825,US,datacenter,Dallas,True
+4826,US,residential,Miami,False
+4827,US,residential,Miami,False
+4828,US,residential,Chicago,False
+4829,US,residential,Los Angeles,False
+4830,US,hosting,New York,True
+4831,DE,mobile,Berlin,False
+4832,US,mobile,Chicago,False
+4833,US,residential,Chicago,False
+4834,US,mobile,Dallas,False
+4835,US,residential,Seattle,False
+4836,US,datacenter,Miami,True
+4837,DE,residential,Frankfurt,False
+4838,US,residential,Miami,False
+4839,US,residential,Chicago,False
+4840,US,residential,Dallas,False
+4841,US,datacenter,Seattle,True
+4842,US,mobile,Los Angeles,False
+4843,US,mobile,Chicago,False
+4844,US,residential,Dallas,False
+4845,US,mobile,Chicago,False
+4846,US,residential,Los Angeles,False
+4847,CA,residential,Toronto,False
+4848,NL,residential,Rotterdam,False
+4849,US,datacenter,New York,True
+4850,US,residential,Los Angeles,False
+4851,CA,datacenter,Toronto,True
+4852,US,hosting,Seattle,True
+4853,GB,residential,London,False
+4854,US,unknown,Los Angeles,True
+4855,CA,unknown,Montreal,True
+4856,US,mobile,New York,False
+4857,US,residential,Miami,False
+4858,FR,residential,Marseille,False
+4859,US,residential,Los Angeles,False
+4860,US,residential,New York,False
+4861,ES,mobile,Barcelona,False
+4862,GB,residential,Birmingham,False
+4863,GB,residential,Birmingham,False
+4864,US,residential,New York,False
+4865,US,residential,Dallas,False
+4866,US,unknown,Seattle,True
+4867,GB,mobile,Manchester,False
+4868,US,datacenter,Miami,True
+4869,US,residential,Miami,False
+4870,GB,datacenter,London,True
+4871,DE,mobile,Frankfurt,False
+4872,NL,residential,Amsterdam,False
+4873,US,mobile,Seattle,False
+4874,US,hosting,New York,True
+4875,ES,residential,Valencia,False
+4876,GB,residential,London,False
+4877,US,unknown,New York,True
+4878,CA,datacenter,Montreal,True
+4879,US,mobile,New York,False
+4880,US,residential,Dallas,False
+4881,US,residential,Dallas,False
+4882,US,mobile,Dallas,False
+4883,US,residential,New York,False
+4884,US,unknown,Miami,True
+4885,US,mobile,Chicago,False
+4886,US,residential,Dallas,False
+4887,GB,residential,Birmingham,False
+4888,US,residential,Los Angeles,False
+4889,ES,residential,Madrid,False
+4890,GB,residential,Birmingham,False
+4891,US,residential,Seattle,False
+4892,US,mobile,Seattle,False
+4893,US,residential,New York,False
+4894,US,residential,Chicago,False
+4895,US,residential,Dallas,False
+4896,US,unknown,Seattle,True
+4897,US,residential,New York,False
+4898,GB,residential,Birmingham,False
+4899,US,mobile,Miami,False
+4900,DE,residential,Munich,False
+4901,US,residential,Miami,False
+4902,CA,mobile,Montreal,False
+4903,US,residential,Seattle,False
+4904,US,residential,Los Angeles,False
+4905,US,residential,Dallas,False
+4906,US,residential,New York,False
+4907,US,mobile,Miami,False
+4908,US,residential,Seattle,False
+4909,US,residential,Miami,False
+4910,GB,residential,London,False
+4911,US,residential,Chicago,False
+4912,GB,residential,London,False
+4913,US,residential,New York,False
+4914,US,residential,Dallas,False
+4915,US,residential,Los Angeles,False
+4916,US,mobile,Miami,False
+4917,GB,hosting,London,True
+4918,US,datacenter,Chicago,True
+4919,US,residential,Miami,False
+4920,GB,residential,London,False
+4921,NL,residential,Rotterdam,False
+4922,US,residential,Seattle,False
+4923,CA,residential,Vancouver,False
+4924,US,unknown,Chicago,True
+4925,CA,datacenter,Toronto,True
+4926,FR,residential,Paris,False
+4927,GB,residential,Birmingham,False
+4928,DE,residential,Munich,False
+4929,US,residential,Los Angeles,False
+4930,US,residential,Seattle,False
+4931,GB,residential,Manchester,False
+4932,US,residential,Chicago,False
+4933,DE,datacenter,Berlin,True
+4934,US,residential,New York,False
+4935,CA,residential,Toronto,False
+4936,US,residential,Seattle,False
+4937,FR,residential,Paris,False
+4938,US,residential,New York,False
+4939,US,residential,Miami,False
+4940,US,mobile,Seattle,False
+4941,US,residential,Dallas,False
+4942,ES,residential,Madrid,False
+4943,GB,mobile,London,False
+4944,GB,residential,Birmingham,False
+4945,US,mobile,New York,False
+4946,US,mobile,Seattle,False
+4947,FR,residential,Marseille,False
+4948,FR,residential,Paris,False
+4949,IT,residential,Milan,False
+4950,US,hosting,Seattle,True
+4951,US,residential,Los Angeles,False
+4952,ES,hosting,Barcelona,True
+4953,NL,residential,Rotterdam,False
+4954,ES,mobile,Barcelona,False
+4955,DE,datacenter,Munich,True
+4956,US,residential,New York,False
+4957,US,residential,New York,False
+4958,GB,residential,London,False
+4959,US,residential,New York,False
+4960,NL,hosting,Rotterdam,True
+4961,US,residential,Chicago,False
+4962,US,hosting,Seattle,True
+4963,US,residential,Chicago,False
+4964,US,residential,Dallas,False
+4965,GB,residential,Birmingham,False
+4966,GB,mobile,London,False
+4967,US,mobile,New York,False
+4968,CA,residential,Toronto,False
+4969,US,hosting,New York,True
+4970,US,residential,Los Angeles,False
+4971,US,residential,Seattle,False
+4972,GB,residential,Birmingham,False
+4973,ES,datacenter,Madrid,True
+4974,US,residential,Chicago,False
+4975,US,residential,Chicago,False
+4976,ES,residential,Barcelona,False
+4977,US,residential,Miami,False
+4978,US,mobile,Chicago,False
+4979,FR,residential,Marseille,False
+4980,CA,residential,Toronto,False
+4981,US,datacenter,Chicago,True
+4982,US,residential,Chicago,False
+4983,CA,mobile,Toronto,False
+4984,ES,mobile,Madrid,False
+4985,US,residential,Dallas,False
+4986,CA,residential,Vancouver,False
+4987,ES,residential,Barcelona,False
+4988,US,datacenter,Chicago,True
+4989,US,residential,Dallas,False
+4990,US,datacenter,Seattle,True
+4991,GB,residential,Manchester,False
+4992,FR,residential,Lyon,False
+4993,US,mobile,Seattle,False
+4994,US,residential,Los Angeles,False
+4995,FR,residential,Paris,False
+4996,US,residential,Los Angeles,False
+4997,US,residential,Seattle,False
+4998,GB,residential,Birmingham,False
+4999,US,mobile,New York,False
+5000,FR,mobile,Paris,False

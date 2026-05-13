@@ -1,0 +1,3 @@
+"country_match_status","total_transactions","fraud_transactions","fraud_rate_pct","avg_amount"
+country_mismatch,8501,465,5.4699447123867780,164.5392389130690507
+country_match,71499,3350,4.6853802151079036,164.0942779619295375
