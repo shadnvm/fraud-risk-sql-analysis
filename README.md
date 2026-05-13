@@ -8,10 +8,10 @@ The project focuses on identifying suspicious transaction behavior, elevated cus
 
 ## Project Structure
 
+```text
 fraud_risk_project/
-
+fraud_risk_project/
 ├── README.md
-│
 ├── data/
 │   └── raw/
 │       ├── customers.csv
@@ -19,10 +19,8 @@ fraud_risk_project/
 │       ├── ip_addresses.csv
 │       ├── transactions.csv
 │       └── chargebacks.csv
-│
 ├── python/
 │   └── generate_synthetic_data.py
-│
 ├── sql/
 │   ├── 01_create_tables.sql
 │   ├── 02_load_data.sql
@@ -30,7 +28,6 @@ fraud_risk_project/
 │   ├── 04_country_mismatch_analysis.sql
 │   ├── 05_customer_risk_profile.sql
 │   └── 06_rapid_transactions.sql
-│
 └── outputs/
 
 ---
